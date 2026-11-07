@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: 'How soon will I have the photos?',
-    a: 'Photos are delivered in 8 to 10 days, and video in about two weeks. If a listing needs to go live sooner, ask about rush processing. It depends on availability.',
+    a: 'Photos and video are delivered within two weeks. If a listing needs to go live sooner, ask about rush processing. It depends on availability.',
   },
   {
     q: 'Do you work with property management companies?',

@@ -18,7 +18,7 @@ const faqs = [
   {
     id: 'turnaround',
     q: 'How soon will I have the images?',
-    a: 'Photos are delivered in 8 to 10 days, and video in about two weeks. If you need them sooner, ask about rush processing. It depends on availability.',
+    a: 'Photos and video are delivered within two weeks. If you need them sooner, ask about rush processing. It depends on availability.',
   },
   {
     id: 'pricing',
@@ -41,6 +41,11 @@ const faqs = [
     a: 'The client who books the shoot can use the images to market that property anywhere: MLS, web, print and social. Any other company that wants to use them, such as a builder, architect, designer or supplier, needs its own license. Multiple licensees get a discount, and we encourage everyone involved to share the cost of the shoot.',
   },
   {
+    id: 'revisions',
+    q: 'Do you offer revisions?',
+    a: "Every project includes one round of revisions. Send your notes in one list within 7 days of delivery and I'll take care of them. Additional rounds are billed hourly.",
+  },
+  {
     id: 'prep',
     q: 'How should I prepare the property?',
     a: 'Clean and stage the home as best you can. Clear clutter off counters and surfaces, replace any burned-out bulbs, and move cars, hoses and trash bins out of sight. Clean the windows, glass doors and mirrors: smudged glass is the hardest thing to fix in editing. Our preparation guide has the full room-by-room checklist.',
@@ -49,7 +54,7 @@ const faqs = [
   {
     id: 'booking',
     q: 'How do I book?',
-    a: 'Send the property details through the contact form and you will hear back within a day with a quote and available dates. For most shoots, payment is due when the photos are delivered. Projects with travel or a larger scope have their terms set out in the quote.',
+    a: 'Send the property details through the contact form and you will hear back within a day with a quote and available dates. New clients pay a 50% deposit to hold the date, with the balance due on delivery. Returning clients are invoiced on delivery.',
     link: { href: '/contact', label: 'Request a quote' },
   },
 ];
