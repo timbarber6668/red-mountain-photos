@@ -18,7 +18,7 @@ const faqs = [
   {
     id: 'turnaround',
     q: 'How soon will I have the images?',
-    a: 'Photos and video are delivered within two weeks. If you need them sooner, ask about rush processing. It depends on availability.',
+    a: 'Photos are delivered in 8 to 10 days, and video in about two weeks. If you need them sooner, ask about rush processing. It depends on availability.',
   },
   {
     id: 'pricing',
