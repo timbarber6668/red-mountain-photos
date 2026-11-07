@@ -82,5 +82,30 @@ export async function POST(request) {
     console.error('Resend error', res.status, await res.text());
     return NextResponse.json({ error: 'send_failed' }, { status: 502 });
   }
+
+  // Hand the inquiry to the invoicing app, which saves it to the CRM, drafts a
+  // reply for Tim to approve and notifies his phone. The email above has already
+  // gone out, so a failure here never affects the visitor.
+  await forwardToInquiries({ ...fields, source });
+
   return NextResponse.json({ ok: true });
+}
+
+//   INQUIRY_INTAKE_URL    e.g. https://invoicing.redmountainphotos.com/api/inquiries
+//   INQUIRY_INTAKE_TOKEN  shared secret, same value in the invoicing project
+async function forwardToInquiries(payload) {
+  const url = process.env.INQUIRY_INTAKE_URL;
+  const token = process.env.INQUIRY_INTAKE_TOKEN;
+  if (!url || !token) return;
+  try {
+    const r = await fetch(url, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!r.ok) console.error('Inquiry intake error', r.status);
+  } catch (err) {
+    console.error('Inquiry intake unreachable', err?.name || 'error');
+  }
 }
