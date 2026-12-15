@@ -13,6 +13,7 @@ const services = [
   {
     slug: 'video',
     title: 'Property Video',
+    href: '/video',
     image: '/images/actual/544A5484.jpg',
     imageAlt:
       'Open-plan penthouse dining and living space with designer chandelier, property video in Mountain Village, Colorado',

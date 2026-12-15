@@ -207,3 +207,10 @@ The expand system went through multiple iterations. Key learnings:
 6. Place photos in `public/images/actual/`
 7. Place `logo.png` (transparent PNG) in `public/images/`
 8. Place `Tim.avif` in `public/images/`
+
+## Video page (Dec 14, 2026)
+- `/video` (`app/video/page.jsx` + client `VideoGallery.jsx`), data in `app/lib/videos.js` (first entry = featured film). Linked from header nav (Work, Video, About, Resources), footer, sitemap and the Property Video service card.
+- Layout copies the home page: split hero (uppercase "HOME TOUR / FILMS", silent 12s loop of 130 Highlands on the right, `130-highlands-loop.mp4`), featured film on a white band, 2-column grid like the services grid, home-style closing CTA. Play cue = the cream "View project" chip.
+- Videos are x264 CRF 18 encodes in two sizes, `<slug>-4k.mp4` and `<slug>-1080.mp4` (`pickSize()` in lib/videos.js picks per screen; hero loop is one 2560px file) of Tim's clean masters in `~/Documents/RedMountain/Reels/source`, hosted on Bunny storage `rmp-deliveries` at `media.redmountainphotos.com/site/video/<slug>.mp4`. Dev serves them from `public/video-local/` (gitignored). Posters are 2560px in `public/images/video/`, grid thumbs 1280px in `thumb/`. Encode script recipe: libx264 -preset slow -crf 18, maxrate 24M (4K) / 12M (1080p), bt709 tags, faststart.
+- Tim's picks: 130 Highlands leads. Removed: 4234 Brown Ranch (Tim), Golden Ledge (burned-in captions, agent on camera). Never use Josh Johnson footage. Locations not shown yet (only 25 Meadows = Avon is known).
+- Header nav spacing was tightened below 420px so five items fit at 360px.

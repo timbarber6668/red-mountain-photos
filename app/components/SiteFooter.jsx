@@ -61,6 +61,7 @@ export default function SiteFooter() {
           <p className="text-[10px] tracking-[0.2em] uppercase text-[#F5F3F0]/40 mb-4">Explore</p>
           <ul className="space-y-2 text-sm mb-6">
             <li><Link href="/#work" className="hover:text-[#c98282] transition-colors">Selected Work</Link></li>
+            <li><Link href="/video" className="hover:text-[#c98282] transition-colors">Video</Link></li>
             <li><Link href="/about" className="hover:text-[#c98282] transition-colors">About</Link></li>
             <li><Link href="/blog" className="hover:text-[#c98282] transition-colors">Resources</Link></li>
             <li><Link href="/#faq" className="hover:text-[#c98282] transition-colors">FAQ</Link></li>
