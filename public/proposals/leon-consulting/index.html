@@ -43,7 +43,9 @@ nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--plane)}
 
 .shot{padding-inline:max(5vw,16px);padding-bottom:clamp(48px,6vw,88px)}
 .shot figure{margin:0 auto;max-width:1180px}
-.frame{border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(60,10,20,.55),0 0 0 1px var(--line);background:#fff}
+.frame:hover{transform:translateY(-4px);box-shadow:0 50px 90px -40px rgba(60,10,20,.65),0 0 0 1px var(--line)}
+@media(prefers-reduced-motion:reduce){.frame,.frame:hover{transition:none;transform:none}}
+.frame{display:block;color:inherit;text-decoration:none;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(60,10,20,.55),0 0 0 1px var(--line);background:#fff}
 .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#e9e7e3}
 .bar i{width:11px;height:11px;border-radius:50%;background:#c9c6c0}
 .bar span{margin-left:10px;font-size:12px;color:#6b6d75;background:#fff;border-radius:6px;padding:2px 12px}
@@ -135,10 +137,10 @@ footer{border-top:1px solid var(--line)}
 
 <section class="shot" id="design" aria-label="Homepage design preview">
   <figure>
-    <div class="frame">
+    <a class="frame" href="/proposals/leon-consulting/homepage" aria-label="Open the full homepage design">
       <div class="bar"><i></i><i></i><i></i><span>leonconsulting.org</span></div>
       <img src="/proposals/leon-consulting/img/concept-desktop.webp" width="1600" height="967" alt="Proposed León Consulting homepage: the headline 'Rooted in community. Driven by impact.' beside Ximena's portrait">
-    </div>
+    </a>
     <figcaption>
       <p style="margin:0"><strong>The proposed homepage.</strong> Your portrait, your words and your colours, with an English / Español switch in the header. The full page scrolls through services, the TMC story, your stage work, your timeline, testimonials and booking.</p>
       <a class="btn" href="/proposals/leon-consulting/homepage">Open the full design</a>
