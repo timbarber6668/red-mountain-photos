@@ -134,8 +134,9 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 .svc li.on a,.svc li a:hover{padding-left:16px}
 .svc li.on h3,.svc li a:hover h3{color:var(--red)}
 .svc li p{grid-column:1;margin:0;color:var(--mute);font-size:16px}
-.svc li .tags{grid-column:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.svc li .tags span{font:500 13px/1 var(--sans);padding:7px 11px;border-radius:99px;background:var(--paper);color:var(--red)}
+.svc li .tags{grid-column:1;display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px}
+.svc li .tags span{display:inline-flex;align-items:center;gap:8px;font:500 14px/1.4 var(--sans);color:var(--ink)}
+.svc li .tags span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red);flex:none}
 .svc li svg{grid-row:1/4;grid-column:2;align-self:center;width:26px;height:26px;color:var(--red);transition:transform .4s var(--ease)}
 .svc li a:hover svg{transform:translateX(6px)}
 .svc .thumb{display:none}
