@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Email signature for Ximena Rebolledo León</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body{font:16px/1.55 Inter,system-ui,sans-serif;background:#f8f4ee;color:#1c1a1e;margin:0;padding:clamp(32px,6vw,72px) 20px}
+  .wrap{max-width:640px;margin:0 auto}
+  .back{font-size:14px;color:#625d63;text-decoration:none}.back:hover{color:#9b1b30}
+  h1{font:400 clamp(36px,6vw,52px)/1.02 'Instrument Serif',serif;letter-spacing:-.015em;margin:18px 0 10px}
+  h1 em{color:#9b1b30}
+  p.how{color:#625d63;margin:0 0 28px}
+  .card{background:#fff;border:1px solid #e4ddd3;border-radius:10px;padding:clamp(20px,4vw,32px);overflow-x:auto}
+  button{margin-top:22px;background:#9b1b30;color:#fff;border:0;border-radius:4px;padding:13px 20px;font:600 13px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+  button:hover{background:#7d1526}
+  ol{color:#625d63;font-size:15px;line-height:1.6;padding-left:20px;margin:28px 0 0}
+  ol li+li{margin-top:6px}
+</style>
+<script src="/proposals/track.js" data-proposal="leon-consulting" data-page="signature" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/proposals/leon-consulting">← Back to the proposal</a>
+  <h1>Your email <em>signature</em></h1>
+  <p class="how">A small extra, ready to use today. Press Copy signature, then paste it into Gmail.</p>
+
+  <div class="card">
+    <!-- the signature: tables and inline styles only, so Gmail keeps the layout -->
+    <div id="sig">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Helvetica,Arial,sans-serif;">
+        <tr>
+          <td valign="top" style="padding:2px 16px 0 0;">
+            <a href="https://leonconsulting.org" style="text-decoration:none;"><img src="https://redmountainphotos.com/proposals/leon-consulting/signature/ximena.png" alt="Ximena Rebolledo León" width="88" height="88" style="display:block;width:88px;height:88px;border:0;border-radius:44px;"></a>
+          </td>
+          <td valign="top" style="padding:0 0 0 16px;border-left:2px solid #9b1b30;">
+            <a href="https://leonconsulting.org" style="text-decoration:none;"><img src="https://redmountainphotos.com/proposals/leon-consulting/signature/leon-logo.png" alt="León Consulting" width="84" style="display:block;width:84px;height:auto;border:0;margin:0 0 10px 0;"></a>
+            <div style="font-size:15px;font-weight:bold;color:#1c1a1e;line-height:20px;"><a href="https://www.name-coach.com/ximena-rebolledoleon" style="color:#1c1a1e;text-decoration:none;">Ximena Rebolledo León</a></div>
+            <div style="font-size:12px;color:#625d63;line-height:18px;padding-bottom:6px;">She | Her | Ella &nbsp;·&nbsp; <a href="https://www.name-coach.com/ximena-rebolledoleon" style="color:#9b1b30;text-decoration:none;">Hear my name</a></div>
+            <div style="font-size:13px;line-height:18px;"><a href="tel:+19707087973" style="color:#9b1b30;text-decoration:none;">970-708-7973</a></div>
+            <div style="font-size:13px;line-height:18px;"><a href="https://leonconsulting.org" style="color:#9b1b30;text-decoration:none;">leonconsulting.org</a></div>
+            <div style="font-size:12px;color:#625d63;line-height:18px;padding-top:4px;">Box 493, Telluride, CO 81435</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <button id="copy" type="button">Copy signature</button>
+  </div>
+
+  <ol>
+    <li>In Gmail on a computer, open Settings (the gear), then See all settings.</li>
+    <li>Under General, find Signature and press Create new. Name it León Consulting.</li>
+    <li>Click in the signature box and paste.</li>
+    <li>Below the box, under Signature defaults, pick it for new emails and for replies, then press Save changes at the bottom of the page.</li>
+  </ol>
+</div>
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var r = document.createRange(); r.selectNode(document.getElementById('sig'));
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    s.removeAllRanges();
+    this.textContent = ok ? 'Copied. Now paste it in Gmail.' : 'Select the signature and press Cmd-C';
+  });
+</script>
+</body>
+</html>
