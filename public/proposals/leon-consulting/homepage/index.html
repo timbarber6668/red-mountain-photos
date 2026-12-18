@@ -270,8 +270,9 @@ details p{color:var(--mute);padding-bottom:26px;margin:0}
 .cta p{margin-inline:auto;color:rgba(255,255,255,.84)}
 .cta .ctas{justify-content:center}
 .cta a.mail{color:#fff;font-weight:600}
-.cta .facts{list-style:none;padding:0;margin:28px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.cta .facts li{font-size:14px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.12);color:#fff}
+.cta .facts{list-style:none;padding:0;margin:30px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}
+.cta .facts li{display:inline-flex;align-items:center;gap:9px;font-size:15px;color:rgba(255,255,255,.9)}
+.cta .facts li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
 .calm{width:min(1040px,calc(100vw - 32px));max-width:none;height:min(760px,calc(100dvh - 32px));max-height:none;padding:0;border:0;border-radius:8px;background:#fff;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
 .calm::backdrop{background:rgba(28,26,30,.62);backdrop-filter:blur(3px)}
 .calm[open]{display:flex;flex-direction:column;animation:calin .35s var(--ease)}
