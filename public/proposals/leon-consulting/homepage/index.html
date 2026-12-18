@@ -215,26 +215,28 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 .steps p{color:var(--mute)}
 @media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps div,.steps div+div{padding:32px 0 8px;border-left:0;border-bottom:1px solid var(--line)}}
 
-/* quotes */
-.quotes{background:var(--blush)}
-.qgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
-.qmain{font:400 clamp(38px,4.4vw,68px)/1.04 var(--serif);letter-spacing:-.015em;margin:0 0 32px;text-indent:-.42em}
-.qmark{display:block;font:400 150px/.7 var(--serif);color:var(--red);height:70px;margin-bottom:12px}
-cite{font-style:normal;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}
-cite b,cite span{grid-column:2}
-cite .av{grid-row:1/3;width:52px;height:52px;border-radius:50%;object-fit:cover;filter:grayscale(1) sepia(.18) contrast(1.06);box-shadow:0 0 0 2px var(--blush),0 0 0 3px var(--red);transition:filter .5s var(--ease)}
-blockquote:hover cite .av{filter:none}
-.qgrid>blockquote cite .av{width:76px;height:76px}
-.qgrid>blockquote{position:sticky;top:130px}
-@media(max-width:860px){.qgrid>blockquote{position:static}}
-cite span{display:block}
-cite b{display:block;font:600 15px/1.4 var(--sans)}
+/* quotes: one row of equal cards that scrolls sideways; cards off-centre fade */
+.quotes{background:var(--blush);overflow:hidden}
+.qhead{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px}
+.qhead .mark{color:var(--red)}
+.qnav{display:flex;gap:10px}
+.qnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font:400 20px/1 var(--sans);cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),opacity .25s}
+.qnav button:hover:not(:disabled){background:var(--ink);color:var(--blush)}
+.qnav button:disabled{opacity:.3;cursor:default}
+.qtrack{--cw:min(560px,82vw);display:flex;gap:clamp(16px,2.4vw,32px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:8px calc(50vw - var(--cw)/2) 12px;margin:0 calc(50% - 50vw)}
+.qtrack::-webkit-scrollbar{display:none}
+.qcard{flex:0 0 var(--cw);scroll-snap-align:center;margin:0;display:flex;flex-direction:column;background:#f8eae7;border:1px solid rgba(28,26,30,.12);border-radius:4px;padding:clamp(28px,3.4vw,44px);opacity:.38;transition:opacity .45s var(--ease)}
+.qcard.on{opacity:1}
+.qcard .qmark{display:block;font:400 110px/.6 var(--serif);color:var(--red);height:46px;margin-bottom:14px}
+.qcard p{font:italic 400 clamp(22px,2vw,28px)/1.3 var(--serif);margin:0 0 32px}
+cite{font-style:normal;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:center;margin-top:auto}
+cite b,cite span{grid-column:2;display:block}
+cite .av{grid-row:1/3;width:84px;height:84px;border-radius:50%;object-fit:cover;filter:grayscale(1) sepia(.18) contrast(1.06);box-shadow:0 0 0 3px #f8eae7,0 0 0 4px var(--red);transition:filter .5s var(--ease)}
+.qcard.on cite .av,.qcard:hover cite .av{filter:none}
+cite b{font:600 16px/1.4 var(--sans)}
 cite span{font-size:14px;color:var(--mute)}
-.qside{padding-top:82px;display:grid}
-.qside blockquote{padding:0 0 36px}
-.qside blockquote+blockquote{padding-top:36px;border-top:1px solid rgba(28,26,30,.2)}
-.qside p{font:italic 400 clamp(22px,2vw,28px)/1.28 var(--serif);margin-bottom:18px}
-@media(max-width:860px){.qgrid{grid-template-columns:minmax(0,1fr)}.qside{padding-top:8px;border-top:1px solid rgba(28,26,30,.2)}.qside blockquote:first-child{padding-top:32px}}
+@media(max-width:860px){.qhead{margin-bottom:28px}.qnav button{width:42px;height:42px}cite .av{width:68px;height:68px}}
+@media(prefers-reduced-motion:reduce){.qcard,.qnav button{transition:none}.qtrack{scroll-behavior:auto}}
 
 /* faq */
 .faq .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px)}
@@ -415,15 +417,14 @@ footer .say{font:italic 300 26px/1.2 var(--serif);color:#f3eee8;margin-top:18px;
   </div>
 </section>
 
-<section class="band quotes">
+<section class="band quotes" aria-labelledby="qh">
   <div class="in">
-    <div class="qgrid">
-    <blockquote style="margin:0"><span class="qmark" aria-hidden="true">“</span><p class="qmain" style="text-indent:0" data-i="q1">She does not speak about equity from a distance; she lives it.</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-jason.webp" width="400" height="400" alt="Jason Corzine" loading="lazy"><b>Jason Corzine</b><span data-i="q1c">President &amp; CEO, Telluride Foundation</span></cite></blockquote>
-    <div class="qside">
-      <blockquote style="margin:0"><p data-i="q2">“Working with Ximena is a masterclass in collaboration and strategic clarity.”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-olga.webp" width="400" height="400" alt="Olga Gonzalez" loading="lazy"><b>Olga Gonzalez</b><span data-i="q2c">CEO, Cultivando</span></cite></blockquote>
-      <blockquote style="margin:0"><p data-i="q4">“Ximena's approach to her work on equity and inclusion has tremendously shaped and transformed how organizations in rural communities in Southwest Colorado approach their work…”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-karla.webp" width="400" height="400" alt="Karla Gonzales Garcia" loading="lazy"><b>Karla Gonzales Garcia</b><span data-i="q4c">Amnesty International USA</span></cite></blockquote>
-      <blockquote style="margin:0"><p data-i="q3">“Both a strategic thinker and a detail-oriented administrator who adds high value to every team.”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-anne.webp" width="400" height="400" alt="Anne Brown" loading="lazy"><b>Anne Brown</b><span data-i="q3c">San Miguel County Commissioner</span></cite></blockquote>
-    </div>
+    <div class="qhead"><span class="mark" id="qh" data-i="qm">What people say</span><div class="qnav"><button type="button" id="qprev" aria-label="Previous testimonial">←</button><button type="button" id="qnext" aria-label="Next testimonial">→</button></div></div>
+    <div class="qtrack" id="qtrack" tabindex="0" aria-label="Testimonials">
+      <blockquote class="qcard"><span class="qmark" aria-hidden="true">“</span><p data-i="q1">She does not speak about equity from a distance; she lives it.</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-jason.webp" width="400" height="400" alt="Jason Corzine" loading="lazy"><b>Jason Corzine</b><span data-i="q1c">President &amp; CEO, Telluride Foundation</span></cite></blockquote>
+      <blockquote class="qcard"><span class="qmark" aria-hidden="true">“</span><p data-i="q2">Working with Ximena is a masterclass in collaboration and strategic clarity.</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-olga.webp" width="400" height="400" alt="Olga Gonzalez" loading="lazy"><b>Olga Gonzalez</b><span data-i="q2c">CEO, Cultivando</span></cite></blockquote>
+      <blockquote class="qcard"><span class="qmark" aria-hidden="true">“</span><p data-i="q4">Ximena's approach to her work on equity and inclusion has tremendously shaped and transformed how organizations in rural communities in Southwest Colorado approach their work…</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-karla.webp" width="400" height="400" alt="Karla Gonzales Garcia" loading="lazy"><b>Karla Gonzales Garcia</b><span data-i="q4c">Amnesty International USA</span></cite></blockquote>
+      <blockquote class="qcard"><span class="qmark" aria-hidden="true">“</span><p data-i="q3">Both a strategic thinker and a detail-oriented administrator who adds high value to every team.</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-anne.webp" width="400" height="400" alt="Anne Brown" loading="lazy"><b>Anne Brown</b><span data-i="q3c">San Miguel County Commissioner</span></cite></blockquote>
     </div>
   </div>
 </section>
@@ -510,7 +511,7 @@ const T={
   kmark:"Conferencias · Maestra de ceremonias · Talleres",kh:"En el escenario, en <em>ambos idiomas.</em>",kp:"Ximena fue maestra de ceremonias del Simposio Nacional de Liderazgo LIDERAMOS 2026. Sabe leer al público, mantiene la conversación honesta y deja a todos con próximos pasos.",kbtn:"Invite a Ximena a su evento",kcredit:"Fotos: Flor Canales, FCM Strategies",
   jm:"La fundadora",jh:"De Santiago a Telluride, <em>una comunidad a la vez.</em>",jdial:"Su trayectoria",
   prh:"Comprender el pasado. Abrazar el presente. <em>Dar forma al futuro.</em>",
-  q1:"No habla de la equidad desde la distancia, sino que la vive.",q1c:"Presidente y CEO, Fundación Telluride",q2:"“Trabajar con Ximena es una clase magistral de colaboración y claridad estratégica.”",q2c:"CEO, Cultivando",q3:"“Una pensadora estratégica y una administradora orientada a los detalles, que aporta un gran valor a cada equipo.”",q3c:"Comisionada del Condado de San Miguel",tcap:"Afuera del Centro Médico Regional de Telluride",tknown:"Sus pacientes la llamaban <em>“Nurse Ximena.”</em> Grababa videos de salud en español y respondía mensajes hasta tarde en la noche para que nadie quedara desatendido.",tq:"“Tu legado no son solo los puestos de trabajo en los que te has desempeñado: son las puertas que has abierto, las vidas que has cambiado y el modelo de atención que has establecido.”",tqc:"Telluride Medical Center",tmore:"Lea el homenaje completo",press1:"En las noticias",p1d:"El homenaje del centro médico",p2d:"Detrás de la campaña de vacunación para la comunidad latina del condado",p3d:"Reportaje de radio sobre el puesto que ella creó, con audio",q4:"“El enfoque de Ximena en su labor sobre equidad e inclusión ha moldeado y transformado profundamente la manera en que las organizaciones de las comunidades rurales del suroeste de Colorado abordan su trabajo…”",q4c:"Amnistía Internacional USA",
+  qm:"Lo que dicen",q1:"No habla de la equidad desde la distancia, sino que la vive.",q1c:"Presidente y CEO, Fundación Telluride",q2:"Trabajar con Ximena es una clase magistral de colaboración y claridad estratégica.",q2c:"CEO, Cultivando",q3:"Una pensadora estratégica y una administradora orientada a los detalles, que aporta un gran valor a cada equipo.",q3c:"Comisionada del Condado de San Miguel",tcap:"Afuera del Centro Médico Regional de Telluride",tknown:"Sus pacientes la llamaban <em>“Nurse Ximena.”</em> Grababa videos de salud en español y respondía mensajes hasta tarde en la noche para que nadie quedara desatendido.",tq:"“Tu legado no son solo los puestos de trabajo en los que te has desempeñado: son las puertas que has abierto, las vidas que has cambiado y el modelo de atención que has establecido.”",tqc:"Telluride Medical Center",tmore:"Lea el homenaje completo",press1:"En las noticias",p1d:"El homenaje del centro médico",p2d:"Detrás de la campaña de vacunación para la comunidad latina del condado",p3d:"Reportaje de radio sobre el puesto que ella creó, con audio",q4:"El enfoque de Ximena en su labor sobre equidad e inclusión ha moldeado y transformado profundamente la manera en que las organizaciones de las comunidades rurales del suroeste de Colorado abordan su trabajo…",q4c:"Amnistía Internacional USA",
   fh:"Preguntas <em>frecuentes</em>",bm:"Conversación gratuita de 30 minutos",bh:"¿Listos para pasar del compromiso <em>a la acción?</em>",bp:"Cuéntenos dónde está y adónde quiere llegar. Le diremos con honestidad si somos la opción adecuada.",bbtn:"Elegir un horario",bf1:"30 minutos, gratis",bf2:"Videollamada por Google Meet",bf3:"En inglés o español",bf4:"Horarios en su zona horaria",bor:"o escriba a",
   ft:"Con raíces en la comunidad. Impulsada por los resultados.",f1:"Servicios",f2:"Empresa",f3:"Contacto"}
 };
@@ -620,6 +621,23 @@ addEventListener('scroll',()=>{if(!svcQ)svcQ=requestAnimationFrame(pickSvc)},{pa
   addEventListener('resize',()=>{size();cur=-1;pick();});
   document.fonts&&document.fonts.ready.then(()=>{size();cur=-1;pick();});
   window.pickChap();
+})();
+</script>
+<script>
+(function(){
+  const t=document.getElementById('qtrack'); if(!t) return;
+  const cards=[...t.children], prev=document.getElementById('qprev'), next=document.getElementById('qnext');
+  let i=0,q=0;
+  function update(){q=0;const mid=t.getBoundingClientRect().left+t.clientWidth/2;let best=0,d=1e9;
+    cards.forEach((c,k)=>{const r=c.getBoundingClientRect(),dd=Math.abs(r.left+r.width/2-mid);if(dd<d){d=dd;best=k}});
+    i=best;cards.forEach((c,k)=>c.classList.toggle('on',k===i));prev.disabled=i===0;next.disabled=i===cards.length-1;}
+  function go(k){k=Math.max(0,Math.min(cards.length-1,k));const c=cards[k];
+    t.scrollTo({left:c.offsetLeft-(t.clientWidth-c.offsetWidth)/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}
+  prev.onclick=()=>go(i-1); next.onclick=()=>go(i+1);
+  cards.forEach((c,k)=>c.addEventListener('click',()=>{if(k!==i)go(k)}));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(i+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(i-1)}});
+  t.addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(update)},{passive:true});
+  addEventListener('resize',update); update();
 })();
 </script>
 </body>
