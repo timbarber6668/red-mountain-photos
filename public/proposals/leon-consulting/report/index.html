@@ -14,7 +14,8 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
 .wrap{max-width:920px;margin:0 auto;padding:0 max(4vw,16px)}
-.sample{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:9px 16px}
+.sample{background:var(--ink);color:#bdb7ba;font-size:13px;padding:9px clamp(16px,4vw,40px);display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap}
+.sample .back{color:#fff;text-decoration:none;font-weight:500}.sample .back:hover{color:var(--gold)}
 .sample b{color:var(--gold);font-weight:600}
 header{padding:44px 0 8px}
 .logo{display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px}
@@ -78,7 +79,7 @@ footer{padding:32px 0 60px;font-size:13px;color:var(--mute)}
 <script src="/proposals/track.js" data-proposal="leon-consulting" data-page="report" defer></script>
 </head>
 <body>
-<div class="sample"><b>Sample report.</b> All numbers below are illustrative, to show the format. Real reports use your live data.</div>
+<div class="sample"><a class="back" href="/proposals/leon-consulting">← Back to the proposal</a><span><b>Sample report.</b> All numbers below are illustrative, to show the format. Real reports use your live data.</span></div>
 <div class="wrap">
 
 <header>
