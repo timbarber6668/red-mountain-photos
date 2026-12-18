@@ -107,7 +107,10 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 @media(max-width:800px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-right:0;border-bottom:1px solid var(--line);padding:36px 12px}}
 
 /* statement */
-.state .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(24px,5vw,80px)}
+.state{border-top:1px solid var(--line)}
+.state .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2.4fr);gap:clamp(28px,5vw,88px);align-items:start}
+.state .why{font:italic 400 clamp(52px,6.4vw,104px)/.92 var(--serif);color:var(--red);letter-spacing:-.02em;margin:0;white-space:nowrap}
+.state .why::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:26px}
 .state .big{font:400 clamp(32px,4vw,58px)/1.1 var(--display);letter-spacing:-.015em;margin:0;max-width:22ch}
 .state .big em{color:var(--red)}
 .state .sub{margin-top:36px;color:var(--mute);max-width:56ch}
@@ -333,18 +336,9 @@ footer .say{font:italic 300 26px/1.2 var(--serif);color:#f3eee8;margin-top:18px;
   </div>
 </section>
 
-<section class="stats" aria-label="At a glance">
-  <div class="in">
-    <div><strong>2004</strong><span data-i="s1t">serving Telluride's communities since</span></div>
-    <div><strong>RN</strong><span data-i="s2t">registered nurse with frontline clinic experience</span></div>
-    <div><strong>2</strong><span data-i="s3t">languages in every engagement</span></div>
-    <div><strong>CAFI</strong><span data-i="s4t">co-founded in 2015 for immigrant rights and access</span></div>
-  </div>
-</section>
-
 <section class="band state">
   <div class="in">
-    <span class="mark" data-i="ph">Why León</span>
+    <h2 class="why" data-i="ph">Why León</h2>
     <div>
       <p class="big" data-i="pbig">You already know what needs to change. What you need is <em>a clear plan, the right partners, and the infrastructure</em> to make it last.</p>
       <p class="sub" data-i="pbody">We work alongside your team to design the plan, build the coalition, remove barriers to access and strengthen the systems behind your mission, in English and Spanish, with the people you serve at the table.</p>
