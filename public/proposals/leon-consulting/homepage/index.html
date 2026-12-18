@@ -229,7 +229,7 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 .quotes{background:var(--blush);overflow:hidden;padding-block:clamp(64px,8vw,112px)}
 .qhead{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:28px}
 .qhead .mark{color:var(--red)}
-.qnav{display:flex;gap:10px}
+.qnav{display:flex;justify-content:center;gap:12px;margin-top:28px}
 .qnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font:400 20px/1 var(--sans);cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),opacity .25s}
 .qnav button:hover:not(:disabled){background:var(--ink);color:var(--blush)}
 .qnav button:disabled{opacity:.3;cursor:default}
@@ -430,13 +430,14 @@ footer .say{font:italic 300 26px/1.2 var(--serif);color:#f3eee8;margin-top:18px;
 
 <section class="band quotes" aria-labelledby="qh">
   <div class="in">
-    <div class="qhead"><span class="mark" id="qh" data-i="qm">What people say</span><div class="qnav"><button type="button" id="qprev" aria-label="Previous testimonial">←</button><button type="button" id="qnext" aria-label="Next testimonial">→</button></div></div>
+    <div class="qhead"><span class="mark" id="qh" data-i="qm">What people say</span></div>
     <div class="qtrack" id="qtrack" tabindex="0" aria-label="Testimonials">
       <blockquote class="qcard"><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-jason.webp" width="400" height="400" alt="Jason Corzine" loading="lazy"><b>Jason Corzine</b><span data-i="q1c">President &amp; CEO, Telluride Foundation</span></cite><p data-i="q1">She does not speak about equity from a distance; she lives it.</p></blockquote>
       <blockquote class="qcard"><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-olga.webp" width="400" height="400" alt="Olga Gonzalez" loading="lazy"><b>Olga Gonzalez</b><span data-i="q2c">CEO, Cultivando</span></cite><p data-i="q2">Working with Ximena is a masterclass in collaboration and strategic clarity.</p></blockquote>
       <blockquote class="qcard"><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-karla.webp" width="400" height="400" alt="Karla Gonzales Garcia" loading="lazy"><b>Karla Gonzales Garcia</b><span data-i="q4c">Amnesty International USA</span></cite><p data-i="q4">Ximena's approach to her work on equity and inclusion has tremendously shaped and transformed how organizations in rural communities in Southwest Colorado approach their work…</p></blockquote>
       <blockquote class="qcard"><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-anne.webp" width="400" height="400" alt="Anne Brown" loading="lazy"><b>Anne Brown</b><span data-i="q3c">San Miguel County Commissioner</span></cite><p data-i="q3">Both a strategic thinker and a detail-oriented administrator who adds high value to every team.</p></blockquote>
     </div>
+    <div class="qnav"><button type="button" id="qprev" aria-label="Previous testimonial">←</button><button type="button" id="qnext" aria-label="Next testimonial">→</button></div>
   </div>
 </section>
 
