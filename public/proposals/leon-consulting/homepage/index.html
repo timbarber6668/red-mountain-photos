@@ -38,6 +38,12 @@ img{max-width:100%;height:auto;display:block}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:20;background:var(--paper);box-shadow:0 1px 0 var(--line);transition:box-shadow .4s}
 main{padding-top:84px}
+.pbar{display:flex;justify-content:space-between;align-items:center;gap:16px;height:30px;padding:0 clamp(16px,4vw,40px);background:var(--ink);color:#bdb7ba;font:500 12px/1 var(--sans);letter-spacing:.02em;overflow:hidden;transition:height .35s var(--ease)}
+.pbar a{color:#fff;text-decoration:none}
+.pbar a:hover{color:var(--gold)}
+header.s .pbar{height:0}
+body{padding-top:30px}
+@media(max-width:560px){.pbar span{display:none}}
 header.s{background:rgba(248,244,238,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
 .hd{display:flex;align-items:center;gap:28px;min-height:84px}
 .logo{--s:46px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1;text-decoration:none;color:var(--ink);margin-right:auto}
@@ -289,6 +295,7 @@ footer .say{font:italic 300 26px/1.2 var(--serif);color:#f3eee8;margin-top:18px;
 <body>
 
 <header id="hdr">
+  <div class="pbar"><a href="/proposals/leon-consulting" id="pback">← Back to the proposal</a><span>Homepage concept for León Consulting</span></div>
   <div class="in hd">
     <a class="logo" href="#top"><b>Le<i>ó</i>n</b><span>Consulting</span></a>
     <nav class="m" aria-label="Main">
