@@ -187,7 +187,7 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 /* journey */
 .jour{background:var(--ink);color:#f3eee8}
 .jour .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,100px)}
-.dial{position:sticky;top:120px;align-self:start;padding-top:8px}
+.dial{position:sticky;top:120px;align-self:start}
 .dial .mark{color:var(--gold)}
 .year{font:400 clamp(88px,12vw,180px)/1.05 var(--display);letter-spacing:-.03em;letter-spacing:-.03em;margin:18px 0 10px;font-variant-numeric:lining-nums;white-space:nowrap}
 .place{font:italic 400 clamp(24px,2.4vw,34px)/1.1 var(--serif);color:var(--blush);min-height:1.2em}
@@ -195,16 +195,15 @@ nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var
 .track span{display:flex;align-items:center;gap:14px;font:500 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#7f7a80;transition:color .4s}
 .track span::before{content:"";width:18px;height:1px;background:currentColor;transition:width .5s var(--ease)}
 .track span.on{color:#fff}.track span.on::before{width:44px;background:var(--gold)}
-.chap{padding:6vh 0 18vh}
-.chap:first-child{padding-top:0}
-.chap:last-child{padding-bottom:4vh}
+.chap{padding:0 0 clamp(56px,9vh,96px)}
+.chap:last-child{padding-bottom:0}
 .chap .mark{color:var(--gold)}
 .chap h3{font-size:clamp(34px,3.6vw,54px);margin:14px 0 18px}
 .chap p{color:#c9c3c7;font-size:18px}
 .jour .intro{margin-bottom:72px}
 .jour .intro h2 em{color:var(--blush)}
 .jour .intro .mark{color:var(--gold)}
-@media(max-width:860px){.jour .grid{grid-template-columns:minmax(0,1fr)}.dial{top:76px;background:var(--ink);z-index:2;padding:14px 0;border-bottom:1px solid #333}.year{font-size:64px;margin:6px 0 2px}.track{display:none}.chap{padding:40px 0 60px}}
+@media(max-width:860px){.jour .grid{grid-template-columns:minmax(0,1fr)}.dial{top:76px;background:var(--ink);z-index:2;padding:14px 0;border-bottom:1px solid #333}.year{font-size:64px;margin:6px 0 2px}.track{display:none}.chap{padding:28px 0 36px}.chap:first-child{padding-top:20px}}
 
 /* process */
 .proc h2{max-width:16ch;margin-bottom:64px}
@@ -520,6 +519,7 @@ const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 const plus='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
 const en={};document.querySelectorAll('[data-i]').forEach(e=>{if(!(e.dataset.i in en))en[e.dataset.i]=e.innerHTML});
 let lang='en',chapObs,svcObs;
+window.__chaps=()=>T[lang].chaps;
 const mql=matchMedia('(max-width:860px)');
 function setStage(k){
   const d=T[lang].svc,i=d.findIndex(s=>s[0]===k);
@@ -544,8 +544,7 @@ function render(l){
   document.documentElement.lang=l;
   $('en').setAttribute('aria-pressed',l==='en');$('es').setAttribute('aria-pressed',l==='es');
   chapObs?.disconnect();
-  chapObs=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const n=+e.target.dataset.n,c=T[lang].chaps[n];$('year').textContent=c[0];$('place').textContent=c[1];$('track').querySelectorAll('span').forEach((s,i)=>s.classList.toggle('on',i===n))})},{rootMargin:'-45% 0px -50% 0px'});
-  document.querySelectorAll('.chap').forEach(c=>chapObs.observe(c));
+  window.pickChap?.();
   svcObs?.disconnect();
   if(typeof pickSvc==='function'){window.svcLast='';pickSvc()}
 }
@@ -587,6 +586,41 @@ function pickSvc(){svcQ=0;const ls=[...document.querySelectorAll('#svclist li')]
  ls.forEach(l=>{const r=l.getBoundingClientRect(),c=Math.abs((r.top+r.bottom)/2-y);if(c<d){d=c;best=l}});
  if(best.dataset.k!==svcLast){svcLast=best.dataset.k;setStage(best.dataset.k)}}
 addEventListener('scroll',()=>{if(!svcQ)svcQ=requestAnimationFrame(pickSvc)},{passive:true});
+</script>
+<script>
+/* Journey: the year on the left changes exactly when a chapter's header reaches the
+   "Her journey" line (desktop) or slides under the sticky year bar (phones). The last
+   chapter is given enough height to reach that line before the dial lets go. */
+(function(){
+  const dial=document.querySelector('.dial'), mark=dial&&dial.querySelector('.mark');
+  if(!dial) return;
+  const mq=matchMedia('(max-width:860px)');
+  let cur=-1, q=0;
+  function size(){
+    const chs=document.querySelectorAll('.chap'), last=chs[chs.length-1];
+    if(!last) return;
+    last.style.minHeight = mq.matches ? '' : (dial.offsetHeight)+'px';
+  }
+  function pick(){
+    q=0;
+    const chs=[...document.querySelectorAll('.chap')];
+    if(!chs.length) return;
+    const line = mq.matches ? dial.getBoundingClientRect().bottom + 8 : mark.getBoundingClientRect().top + 4;
+    let n=0;
+    chs.forEach((c,i)=>{ const m=c.querySelector('.mark'); if(m.getBoundingClientRect().top<=line) n=i; });
+    if(n===cur) return;
+    cur=n;
+    const c=window.__chaps()[n];
+    document.getElementById('year').textContent=c[0];
+    document.getElementById('place').textContent=c[1];
+    document.querySelectorAll('#track span').forEach((s,i)=>s.classList.toggle('on',i===n));
+  }
+  window.pickChap=function(){cur=-1;size();pick();};
+  addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(pick)},{passive:true});
+  addEventListener('resize',()=>{size();cur=-1;pick();});
+  document.fonts&&document.fonts.ready.then(()=>{size();cur=-1;pick();});
+  window.pickChap();
+})();
 </script>
 </body>
 </html>
