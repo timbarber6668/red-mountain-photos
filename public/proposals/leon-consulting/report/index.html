@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample monthly report for León Consulting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f4ee;--card:#fff;--ink:#1c1a1e;--mute:#625d63;--line:#e4ddd3;--red:#9b1b30;--blush:#f2d9d6;--gold:#e2a93b;--up:#2f6b45;
+--serif:"Instrument Serif",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
+.wrap{max-width:920px;margin:0 auto;padding:0 max(4vw,16px)}
+.sample{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:9px 16px}
+.sample b{color:var(--gold);font-weight:600}
+header{padding:44px 0 8px}
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px}
+.logo b{font:400 40px/.86 var(--serif)}.logo b i{font-style:normal;color:var(--red)}
+.logo span{font:500 9px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.hd p{margin:0;text-align:right;color:var(--mute);font-size:14px}
+h1{font:400 clamp(40px,6vw,64px)/1 var(--serif);letter-spacing:-.01em;margin:36px 0 10px}
+h1 em{color:var(--red)}
+h2{font:400 32px/1.1 var(--serif);margin:0 0 4px}
+h3{font:600 13px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+.lede{font-size:18px;max-width:62ch;margin:0}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);font-size:14px;margin:0 0 22px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:28px}
+.kpis div{padding:18px 14px 18px 0;border-bottom:1px solid var(--line)}
+.kpis strong{display:block;font:400 clamp(40px,5vw,56px)/1 var(--serif);color:var(--red)}
+.kpis span{display:block;font-size:14px;margin-top:6px}
+.d{font-size:13px;font-weight:600;color:var(--up)}.d.dn{color:var(--mute)}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.g2{grid-template-columns:minmax(0,1fr)}}
+.chart{display:flex;align-items:flex-end;gap:3px;height:140px;margin-top:6px}
+.chart i{flex:1;background:var(--blush);border-radius:3px 3px 0 0}
+.chart i.hi{background:var(--red)}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:6px}
+.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bars li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:14px}
+.bars .t{height:12px;background:#f1ece4;border-radius:99px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--red);border-radius:99px}
+.bars .t i.g{background:var(--gold)}
+.bars b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.split{display:flex;height:34px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:600}
+.split div{display:flex;align-items:center;padding:0 12px;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:0 8px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lang{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:4px;background:#f1ece4;margin-left:6px;vertical-align:1px}
+.lang.es{background:var(--blush);color:var(--red)}
+.ai td{text-align:center}.ai td:first-child{text-align:left}
+.ai th{text-align:center}.ai th:first-child{text-align:left}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px}
+.y{background:var(--red)}.m{background:#fff;border:2px solid var(--red)}.no{background:#e9e3da}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+.scroll{overflow-x:auto}
+.list{margin:0;padding-left:18px}.list li{margin-bottom:6px}
+.next{counter-reset:n;list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.next li{counter-increment:n;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.next li::before{content:counter(n);font:400 40px/1 var(--serif);color:var(--red)}
+.next b{display:block;font-size:17px;margin-bottom:2px}
+.next span{color:var(--mute)}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mini div{border-top:1px solid var(--line);padding-top:10px}
+.mini strong{display:block;font:400 34px/1 var(--serif)}
+.mini span{font-size:13px;color:var(--mute)}
+footer{padding:32px 0 60px;font-size:13px;color:var(--mute)}
+</style>
+<script src="/proposals/track.js" data-proposal="leon-consulting" data-page="report" defer></script>
+</head>
+<body>
+<div class="sample"><b>Sample report.</b> All numbers below are illustrative, to show the format. Real reports use your live data.</div>
+<div class="wrap">
+
+<header>
+  <div class="hd">
+    <div class="logo"><b>Le<i>ó</i>n</b><span>Consulting</span></div>
+    <p>Website report · June 2027<br>Prepared for Ximena Rebolledo León</p>
+  </div>
+  <h1>June in one line: <em>more calls, and ChatGPT now names you.</em></h1>
+  <p class="lede">Visits were up 18% on May, four people booked a call through the site, and for the first time ChatGPT listed you when asked for a bilingual health equity consultant in Colorado. Spanish readers grew fastest.</p>
+  <div class="kpis">
+    <div><strong>612</strong><span>visitors</span><span class="d">▲ 18% vs May</span></div>
+    <div><strong>4</strong><span>calls booked</span><span class="d">▲ from 2</span></div>
+    <div><strong>3 / 10</strong><span>AI questions that name you</span><span class="d">▲ from 1</span></div>
+    <div><strong>14.2</strong><span>average Google position</span><span class="d">▲ from 19.8</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>Visitors</h2>
+  <p class="sub">Who came, in which language, and on what.</p>
+  <div class="card">
+    <h3>Visitors per day</h3>
+    <div class="chart" id="daily" aria-label="Bar chart of daily visitors in June, peaking on June 12"></div>
+    <div class="axis"><span>Jun 1</span><span>Jun 10</span><span>Jun 20</span><span>Jun 30</span></div>
+    <p class="note">The spike on June 12 followed your LinkedIn post about the Telluride Foundation workshop: 71 visitors that day.</p>
+  </div>
+  <div class="g2" style="margin-top:16px">
+    <div class="card">
+      <h3>Language</h3>
+      <div class="split"><div style="width:64%;background:var(--ink);color:#fff">English 64%</div><div style="width:36%;background:var(--red);color:#fff">Español 36%</div></div>
+      <p class="note">Spanish readers up 31% on May. Most arrive on the Spanish homepage from Google.</p>
+      <h3 style="margin-top:22px">Device</h3>
+      <div class="split"><div style="width:58%;background:var(--blush);color:var(--red)">Phone 58%</div><div style="width:42%;background:#f1ece4">Computer 42%</div></div>
+    </div>
+    <div class="card">
+      <h3>Most-read pages</h3>
+      <table>
+        <tr><th>Page</th><th class="n">Views</th></tr>
+        <tr><td>Home</td><td class="n">488</td></tr>
+        <tr><td>Health equity &amp; access</td><td class="n">161</td></tr>
+        <tr><td>Inicio<span class="lang es">ES</span></td><td class="n">142</td></tr>
+        <tr><td>Speaking</td><td class="n">97</td></tr>
+        <tr><td>About</td><td class="n">83</td></tr>
+        <tr><td>TMC case study</td><td class="n">64</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How people found you</h2>
+  <p class="sub">Where each visit came from.</p>
+  <div class="g2">
+    <div class="card">
+      <h3>Sources</h3>
+      <ul class="bars">
+        <li><span>Google search</span><span class="t"><i style="width:41%"></i></span><b>41%</b></li>
+        <li><span>Direct</span><span class="t"><i style="width:24%"></i></span><b>24%</b></li>
+        <li><span>LinkedIn</span><span class="t"><i style="width:15%"></i></span><b>15%</b></li>
+        <li><span>Partner sites</span><span class="t"><i style="width:9%"></i></span><b>9%</b></li>
+        <li><span>AI assistants</span><span class="t"><i class="g" style="width:7%"></i></span><b>7%</b></li>
+        <li><span>Email</span><span class="t"><i style="width:4%"></i></span><b>4%</b></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>AI assistants and partner sites</h3>
+      <table>
+        <tr><th>From</th><th class="n">Visits</th></tr>
+        <tr><td>ChatGPT</td><td class="n">24</td></tr>
+        <tr><td>Perplexity</td><td class="n">11</td></tr>
+        <tr><td>Gemini</td><td class="n">7</td></tr>
+        <tr><td>telluridefoundation.org</td><td class="n">22</td></tr>
+        <tr><td>sanmiguelcountyco.gov</td><td class="n">18</td></tr>
+        <tr><td>koto.org</td><td class="n">9</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Google search</h2>
+  <p class="sub">From Google Search Console: how often you showed up, and what people typed.</p>
+  <div class="mini" style="margin-bottom:18px">
+    <div><strong>9,840</strong><span>times you appeared in results ▲ 26%</span></div>
+    <div><strong>251</strong><span>clicks to your site ▲ 22%</span></div>
+    <div><strong>14.2</strong><span>average position ▲ from 19.8</span></div>
+  </div>
+  <div class="card scroll">
+    <table>
+      <tr><th>Search</th><th class="n">Shown</th><th class="n">Clicks</th><th class="n">Position</th></tr>
+      <tr><td>ximena rebolledo leon</td><td class="n">212</td><td class="n">88</td><td class="n">1.0</td></tr>
+      <tr><td>health equity consultant colorado</td><td class="n">1,430</td><td class="n">31</td><td class="n">8.4</td></tr>
+      <tr><td>consultora de equidad en salud<span class="lang es">ES</span></td><td class="n">760</td><td class="n">24</td><td class="n">6.1</td></tr>
+      <tr><td>bilingual dei facilitator</td><td class="n">1,105</td><td class="n">17</td><td class="n">11.7</td></tr>
+      <tr><td>telluride latino community health</td><td class="n">388</td><td class="n">15</td><td class="n">4.3</td></tr>
+      <tr><td>conferencista latina en colorado<span class="lang es">ES</span></td><td class="n">295</td><td class="n">12</td><td class="n">7.9</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>AI visibility</h2>
+  <p class="sub">Each month I ask the same 10 questions in four AI assistants and record whether you're named.</p>
+  <div class="card scroll">
+    <table class="ai">
+      <tr><th>Question</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th><th>Perplexity</th></tr>
+      <tr><td>Bilingual health equity consultant in Colorado</td><td><span class="dot y" title="Named and linked"></span></td><td><span class="dot m" title="Named"></span></td><td><span class="dot no" title="Not named"></span></td><td><span class="dot y" title="Named and linked"></span></td></tr>
+      <tr><td>Who can facilitate DEI training in Spanish and English?</td><td><span class="dot m"></span></td><td><span class="dot no"></span></td><td><span class="dot no"></span></td><td><span class="dot y"></span></td></tr>
+      <tr><td>Latina keynote speaker on health access, Southwest Colorado</td><td><span class="dot y"></span></td><td><span class="dot no"></span></td><td><span class="dot m"></span></td><td><span class="dot y"></span></td></tr>
+      <tr><td>Consultora bilingüe de equidad en salud en Colorado</td><td><span class="dot no"></span></td><td><span class="dot no"></span></td><td><span class="dot no"></span></td><td><span class="dot m"></span></td></tr>
+      <tr><td>How to set up a health access facilitator role at a rural hospital</td><td><span class="dot no"></span></td><td><span class="dot no"></span></td><td><span class="dot no"></span></td><td><span class="dot no"></span></td></tr>
+      <tr><td colspan="5" style="text-align:left;color:var(--mute);font-size:13px">+ 5 more questions in the full sheet</td></tr>
+    </table>
+    <div class="legend"><span><span class="dot y"></span> Named and linked</span><span><span class="dot m"></span> Named, no link</span><span><span class="dot no"></span> Not named</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Leads</h2>
+  <p class="sub">Calls booked and messages sent, and the page each person was on before they reached out.</p>
+  <div class="mini" style="margin-bottom:18px">
+    <div><strong>4</strong><span>calls booked ▲ from 2</span></div>
+    <div><strong>3</strong><span>contact form messages</span></div>
+    <div><strong>6</strong><span>email link clicks</span></div>
+  </div>
+  <div class="card scroll">
+    <table>
+      <tr><th>Date</th><th>Type</th><th>Came from</th><th>Last page before</th></tr>
+      <tr><td>Jun 4</td><td>Call booked</td><td>Google: “health equity consultant colorado”</td><td>Health equity &amp; access</td></tr>
+      <tr><td>Jun 12</td><td>Call booked</td><td>LinkedIn</td><td>Speaking</td></tr>
+      <tr><td>Jun 19</td><td>Message<span class="lang es">ES</span></td><td>Google</td><td>Inicio</td></tr>
+      <tr><td>Jun 23</td><td>Call booked</td><td>ChatGPT</td><td>Home</td></tr>
+      <tr><td>Jun 27</td><td>Call booked</td><td>telluridefoundation.org</td><td>TMC case study</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="g2">
+    <div>
+      <h2>Google Business Profile</h2>
+      <p class="sub">Your listing on Google Maps and search.</p>
+      <div class="mini" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <div><strong>1,120</strong><span>profile views</span></div>
+        <div><strong>38</strong><span>website clicks</span></div>
+        <div><strong>5</strong><span>direction requests</span></div>
+        <div><strong>2</strong><span>new reviews (5★)</span></div>
+      </div>
+    </div>
+    <div>
+      <h2>Site health</h2>
+      <p class="sub">Speed, uptime and upkeep.</p>
+      <div class="mini" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <div><strong>100%</strong><span>uptime</span></div>
+        <div><strong>0.8s</strong><span>load time on phones</span></div>
+        <div><strong>1</strong><span>broken link found and fixed</span></div>
+        <div><strong>3</strong><span>updates made</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:24px">
+    <div class="card">
+      <h3>Updates made this month</h3>
+      <ul class="list">
+        <li>Added the Cultivando workshop to Speaking, in both languages</li>
+        <li>New testimonial from the San Miguel County Commission</li>
+        <li>Fixed a broken link to the CAFI site</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Reputation</h3>
+      <ul class="list">
+        <li>2 new sites linking to you: the Telluride Foundation grantee page and a Colorado Health Institute event listing</li>
+        <li>Mentioned in KOTO's June community calendar</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <h2>Three things to do next</h2>
+  <p class="sub">My recommendations for July.</p>
+  <ol class="next">
+    <li><div><b>Post on LinkedIn once a week, linking to one page</b><span>June 12 showed that a single post can bring 70 people in a day. I can draft them from your existing services pages.</span></div></li>
+    <li><div><b>Add a Spanish FAQ about facilitator roles</b><span>Spanish searches are growing fastest, and no AI assistant names you for the Spanish questions yet. A short FAQ page gives them something to quote.</span></div></li>
+    <li><div><b>Ask two past clients for a Google review</b><span>Reviews feed both Google Maps and AI answers. A short request email is ready whenever you want it.</span></div></li>
+  </ol>
+</section>
+
+<footer>Sources: Google Analytics, Google Search Console, Google Business Profile, booking and form tracking on the site, and a manual AI test on June 30. Sent on the first weekday of each month.</footer>
+</div>
+<script>
+{
+  const v=[11,14,9,22,18,16,8,12,17,19,24,71,38,21,13,10,18,20,23,17,15,9,11,22,26,19,18,12,10,20];
+  const max=Math.max(...v);
+  document.getElementById('daily').innerHTML=v.map((n,i)=>`<i class="${n===max?'hi':''}" style="height:${Math.max(4,n/max*100)}%" title="June ${i+1}: ${n} visitors"></i>`).join('');
+}
+</script>
+</body>
+</html>

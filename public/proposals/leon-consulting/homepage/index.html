@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>León Consulting homepage concept</title>
+<meta name="description" content="León Consulting helps clinics, nonprofits, foundations and local governments turn good intentions into lasting systems, with bilingual strategic planning, health-access design and facilitation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f8f4ee;--paper2:#efe8dd;--ink:#1c1a1e;--mute:#5d5a60;--line:#ddd4c7;--red:#9b1b30;--red2:#7a1426;--blush:#f2d9d6;--gold:#e2a93b;
+--serif:"Instrument Serif",Georgia,serif;--display:var(--serif);--sans:"Inter",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--red);color:#fff}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;margin:0;text-wrap:balance;font-optical-sizing:auto}
+h2{font-size:clamp(38px,5vw,72px);line-height:.98}
+h3{font-size:clamp(26px,2.4vw,34px);line-height:1.08;font-weight:400;letter-spacing:-.01em}
+h1 em,h2 em,h3 em{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+em{font-style:italic}
+p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%;height:auto;display:block}
+.in{max-width:1320px;margin:0 auto;padding-inline:max(5vw,20px)}
+.band{padding-block:clamp(80px,11vw,160px)}
+.mark{display:inline-flex;align-items:center;gap:10px;font:600 15px/1.2 var(--sans);color:var(--red)}
+.mark::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .35s var(--ease),color .35s var(--ease),gap .35s var(--ease)}
+.btn:hover{gap:18px}
+.btn.p{background:var(--red);color:#fff}.btn.p:hover{background:var(--red2)}
+.btn.w{background:#fff;color:var(--red)}.btn.w:hover{background:var(--gold);color:var(--ink)}
+.ul{font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:6px;color:var(--red)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;background:var(--paper);box-shadow:0 1px 0 var(--line);transition:box-shadow .4s}
+main{padding-top:84px}
+header.s{background:rgba(248,244,238,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;gap:28px;min-height:84px}
+.logo{--s:46px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo b{font:400 var(--s)/.86 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.logo b i{font-style:normal;color:var(--red)}
+.logo span{display:block;font:500 max(9px,calc(var(--s)*.19))/1 var(--sans);text-transform:uppercase;white-space:nowrap;margin-top:calc(var(--s)*.12)}
+@media(max-width:700px){.logo{--s:42px}}
+nav.m{display:flex;gap:30px;font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+nav.m a{white-space:nowrap;text-decoration:none;padding:10px 0;background:linear-gradient(var(--red),var(--red)) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}
+nav.m a:hover{background-size:100% 1px}
+nav.m{position:relative}
+nav.m a{transition:background-size .4s var(--ease),color .3s var(--ease)}
+nav.m a.on{color:var(--red)}
+nav.m .ind{position:absolute;left:0;bottom:2px;height:2px;width:0;background:var(--red);border-radius:2px;opacity:0;pointer-events:none;transition:transform .5s var(--ease),width .5s var(--ease),opacity .3s}
+@media(prefers-reduced-motion:reduce){nav.m .ind{transition:opacity .2s}}
+.lang{display:flex;padding:3px;border:1px solid var(--ink);border-radius:99px;font:600 13px/1 var(--sans)}
+.lang button{border:0;background:none;color:var(--ink);min-width:44px;min-height:38px;padding:0 14px;border-radius:99px;cursor:pointer;font:inherit;transition:background .3s var(--ease),color .3s var(--ease)}
+.lang button:hover{background:var(--paper2)}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.lang .s{display:none}
+@media(max-width:700px){.lang .l{display:none}.lang .s{display:inline}.lang button{padding:0 10px}}
+@media(max-width:1080px){nav.m{display:none}}
+@media(max-width:560px){.hd .btn{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:min(calc(100svh - 84px),900px)}
+.hero .copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,6vw,88px) max(5vw,20px);padding-left:max(calc((100vw - 1320px)/2 + 5vw),20px)}
+.hero h1{font-weight:400;font-size:clamp(52px,7vw,118px);line-height:.95;letter-spacing:-.025em}
+.hero h1 em{display:block;color:var(--red)}
+.echo{font:italic 400 clamp(22px,2.1vw,30px)/1.2 var(--serif);color:var(--mute);margin:22px 0 0;max-width:none}
+.echo span{display:inline-block;margin-right:.35em}
+.hero .lede{margin:34px 0 0;font-size:18px;color:var(--mute);max-width:44ch}
+.ctas{display:flex;flex-wrap:wrap;gap:20px 30px;align-items:center;margin-top:36px}
+.photo{position:relative;background:#f3f2f1;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;animation:reveal 1.4s var(--ease) both .15s}
+@keyframes reveal{from{clip-path:inset(0 0 0 100%);transform:scale(1.06)}to{clip-path:inset(0);transform:none}}
+.photo .tag{position:absolute;left:24px;bottom:24px;background:var(--paper);padding:14px 18px;font-size:14px;line-height:1.35}
+.photo .tag b{display:block;font:italic 400 22px/1.1 var(--serif)}
+.photo .cred{position:absolute;right:16px;bottom:12px;font-size:11px;color:#8a8790}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-top:40px;padding-inline:20px}.photo{aspect-ratio:4/5;max-height:80svh}}
+
+/* proof */
+.proof{background:var(--red);color:#fff}
+.proof .in{padding-block:28px 32px}
+.proof .top{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.22)}
+.proof .mark{color:#fff}
+.proof em{font-style:normal;font-size:14px;color:var(--blush)}
+.proof em strong{color:#fff;font-weight:600}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 24px 0;font:italic 400 clamp(22px,2vw,28px)/1.15 var(--serif);border-left:1px solid rgba(255,255,255,.22)}
+.proof li:first-child{padding-left:0;border-left:0}
+@media(max-width:1180px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:520px){.proof ul{grid-template-columns:1fr}.proof li{padding:14px 0 0;border-left:0}}
+
+/* stats */
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats div{padding:56px 28px 52px;border-right:1px solid var(--line);text-align:center}
+.stats div:last-child{border:0}
+.stats strong{display:block;font:italic 400 clamp(48px,5.4vw,80px)/.9 var(--serif);color:var(--red);margin-bottom:14px}
+.stats span{font-size:15px;color:var(--mute)}
+@media(max-width:800px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-right:0;border-bottom:1px solid var(--line);padding:36px 12px}}
+
+/* statement */
+.state .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(24px,5vw,80px)}
+.state .big{font:400 clamp(32px,4vw,58px)/1.1 var(--display);letter-spacing:-.015em;margin:0;max-width:22ch}
+.state .big em{color:var(--red)}
+.state .sub{margin-top:36px;color:var(--mute);max-width:56ch}
+@media(max-width:860px){.state .in{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.svc{background:var(--paper2)}
+.svc .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:56px}
+.svc .top em,.svc h2 em{color:var(--red)}
+.svc .grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,88px)}
+.svc .pin{position:sticky;top:108px;align-self:start;container-type:inline-size}
+.svc .pin .top{margin-bottom:24px}
+.stage{position:relative;width:100%;height:min(calc(100svh - 108px - 180px),125cqw);min-height:260px;overflow:hidden;background:var(--ink)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .7s var(--ease),transform 1.2s var(--ease)}
+.stage img.on{opacity:1;transform:none}
+.stage figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;color:#fff;font-size:12px;background:linear-gradient(transparent,rgba(0,0,0,.45))}
+.svc ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);align-self:start}
+.svc li{border-bottom:1px solid var(--line)}
+.svc li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;padding:34px 0;text-decoration:none;transition:padding .5s var(--ease)}
+.svc li h3{transition:color .35s var(--ease)}
+.svc li.on a,.svc li a:hover{padding-left:16px}
+.svc li.on h3,.svc li a:hover h3{color:var(--red)}
+.svc li p{grid-column:1;margin:0;color:var(--mute);font-size:16px}
+.svc li .tags{grid-column:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.svc li .tags span{font:500 13px/1 var(--sans);padding:7px 11px;border-radius:99px;background:var(--paper);color:var(--red)}
+.svc li svg{grid-row:1/4;grid-column:2;align-self:center;width:26px;height:26px;color:var(--red);transition:transform .4s var(--ease)}
+.svc li a:hover svg{transform:translateX(6px)}
+.svc .thumb{display:none}
+@media(max-width:860px){.svc .pin{position:static}.svc .grid{grid-template-columns:minmax(0,1fr)}.stage{display:none}.svc .top{margin-bottom:32px}.svc .top h2{font-size:clamp(48px,13vw,64px)}.svc li a,.svc li.on a,.svc li a:hover{grid-template-columns:72px minmax(0,1fr);gap:6px 18px;padding:26px 0}.svc .thumb{display:block;grid-row:1;grid-column:1;width:72px;height:72px;border-radius:50%;object-fit:cover;align-self:center}.svc li h3{grid-row:1;grid-column:2;align-self:center;font-size:27px}.svc li p,.svc li .tags{grid-column:1/-1}.svc li p{margin-top:10px}.svc li svg{display:none}}
+
+/* case */
+.case{background:var(--red);color:#fff}
+.case .in:not(.story):not(.news){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,100px)}
+.case .mark{color:#fff}
+.case h2{margin:22px 0 28px}
+.case h2 em{color:var(--blush)}
+.case p{color:rgba(255,255,255,.84)}
+.case dl{margin:0;border-top:1px solid rgba(255,255,255,.4)}
+.case dl div{padding:28px 0;border-bottom:1px solid rgba(255,255,255,.4)}
+.case dt{font:italic 400 30px/1 var(--serif);margin-bottom:10px}
+.case dd{margin:0;color:rgba(255,255,255,.84)}
+.case .story{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.62fr) minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:end;margin-top:clamp(56px,7vw,96px);padding-top:clamp(40px,5vw,64px);border-top:1px solid rgba(255,255,255,.4)}
+.case figure{margin:0;position:relative}
+.case figure img{display:block;width:100%;height:auto;object-fit:cover}
+.case .s1 img{aspect-ratio:3/2}.case .s2 img{aspect-ratio:2/3}
+.case figcaption{margin-top:10px;font-size:13px;color:rgba(255,255,255,.7)}
+.case .s3{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.case .known{margin:0;font-size:17px;color:rgba(255,255,255,.88)}
+.case .known em{font:italic 400 1.35em/1 var(--serif);color:#fff}
+.case .s3 blockquote{margin:0;padding-left:18px;border-left:2px solid var(--gold)}
+.case .s3 blockquote p{font:italic 400 clamp(22px,2vw,28px)/1.22 var(--serif);color:#fff;margin:0 0 12px}
+.case .s3 cite{display:block;font:600 14px/1.3 var(--sans);font-style:normal;color:var(--blush)}
+.case .more{color:#fff;font-weight:600;font-size:15px;text-underline-offset:4px}
+.case .news{margin-top:clamp(48px,6vw,80px)}
+.case .news ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.4)}
+.case .news li+li{border-left:1px solid rgba(255,255,255,.25)}
+.case .news a{display:flex;flex-direction:column;gap:8px;height:100%;padding:22px 22px 22px 0;color:#fff;text-decoration:none}
+.case .news li+li a{padding-left:22px}
+.case .news small{font-size:13px;color:var(--blush)}
+.case .news b{font:italic 400 clamp(22px,2vw,27px)/1.15 var(--serif)}
+.case .news span{font-size:14px;color:rgba(255,255,255,.75)}
+.case .news a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media(max-width:860px){.case .news ul{grid-template-columns:minmax(0,1fr)}.case .news li+li{border-left:0;border-top:1px solid rgba(255,255,255,.25)}.case .news li+li a{padding-left:0}}
+@media(max-width:960px){.case .story{grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr)}.case .s3{grid-column:1/-1}}
+@media(max-width:560px){.case .story{grid-template-columns:minmax(0,1fr)}.case .s2{display:none}}
+@media(max-width:860px){.case .in:not(.story):not(.news){grid-template-columns:minmax(0,1fr)}}
+
+/* speaking */
+.speak{position:relative;min-height:min(92svh,900px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#111}
+.speak>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.speak::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,18,.88) 0%,rgba(18,14,18,.55) 38%,rgba(18,14,18,0) 70%),linear-gradient(0deg,rgba(18,14,18,.6),transparent 40%)}
+.speak .in{position:relative;z-index:1;width:100%;padding-block:clamp(64px,9vw,120px)}
+.speak .mark{color:var(--gold)}
+.speak h2{margin:18px 0 22px;max-width:11ch}
+.speak h2 em{color:var(--blush)}
+.speak p{color:#e7e1e3;max-width:42ch}
+.speak ul{list-style:none;padding:0;margin:26px 0 34px;display:flex;flex-wrap:wrap;gap:10px 22px;max-width:560px;font:italic 400 22px/1.2 var(--serif)}
+.speak li+li::before{content:"·";margin-right:22px;color:var(--gold)}
+.speak .cred{position:absolute;right:20px;bottom:14px;font-size:11px;color:#bdb7ba;z-index:1}
+.crowd{display:block;width:100%;aspect-ratio:1600/556;object-fit:cover}
+@media(max-width:700px){.speak>img{object-position:70% 30%}.speak::after{background:linear-gradient(0deg,rgba(18,14,18,.92) 30%,rgba(18,14,18,.2))}}
+
+/* journey */
+.jour{background:var(--ink);color:#f3eee8}
+.jour .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,100px)}
+.dial{position:sticky;top:120px;align-self:start;padding-top:8px}
+.dial .mark{color:var(--gold)}
+.year{font:400 clamp(88px,12vw,180px)/1.05 var(--display);letter-spacing:-.03em;letter-spacing:-.03em;margin:18px 0 10px;font-variant-numeric:lining-nums;white-space:nowrap}
+.place{font:italic 400 clamp(24px,2.4vw,34px)/1.1 var(--serif);color:var(--blush);min-height:1.2em}
+.track{margin-top:36px;display:grid;gap:10px}
+.track span{display:flex;align-items:center;gap:14px;font:500 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#7f7a80;transition:color .4s}
+.track span::before{content:"";width:18px;height:1px;background:currentColor;transition:width .5s var(--ease)}
+.track span.on{color:#fff}.track span.on::before{width:44px;background:var(--gold)}
+.chap{padding:6vh 0 18vh}
+.chap:first-child{padding-top:0}
+.chap:last-child{padding-bottom:4vh}
+.chap .mark{color:var(--gold)}
+.chap h3{font-size:clamp(34px,3.6vw,54px);margin:14px 0 18px}
+.chap p{color:#c9c3c7;font-size:18px}
+.jour .intro{margin-bottom:72px}
+.jour .intro h2 em{color:var(--blush)}
+.jour .intro .mark{color:var(--gold)}
+@media(max-width:860px){.jour .grid{grid-template-columns:minmax(0,1fr)}.dial{top:76px;background:var(--ink);z-index:2;padding:14px 0;border-bottom:1px solid #333}.year{font-size:64px;margin:6px 0 2px}.track{display:none}.chap{padding:40px 0 60px}}
+
+/* process */
+.proc h2{max-width:16ch;margin-bottom:64px}
+.proc h2 em{color:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.steps div{padding:40px 40px 0 0}
+.steps div+div{padding-left:40px;border-left:1px solid var(--line)}
+.steps h3{font-style:italic;color:var(--red);margin-bottom:14px}
+.steps p{color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps div,.steps div+div{padding:32px 0 8px;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* quotes */
+.quotes{background:var(--blush)}
+.qgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.qmain{font:400 clamp(38px,4.4vw,68px)/1.04 var(--serif);letter-spacing:-.015em;margin:0 0 32px;text-indent:-.42em}
+.qmark{display:block;font:400 150px/.7 var(--serif);color:var(--red);height:70px;margin-bottom:12px}
+cite{font-style:normal;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}
+cite b,cite span{grid-column:2}
+cite .av{grid-row:1/3;width:52px;height:52px;border-radius:50%;object-fit:cover;filter:grayscale(1) sepia(.18) contrast(1.06);box-shadow:0 0 0 2px var(--blush),0 0 0 3px var(--red);transition:filter .5s var(--ease)}
+blockquote:hover cite .av{filter:none}
+.qgrid>blockquote cite .av{width:76px;height:76px}
+.qgrid>blockquote{position:sticky;top:130px}
+@media(max-width:860px){.qgrid>blockquote{position:static}}
+cite span{display:block}
+cite b{display:block;font:600 15px/1.4 var(--sans)}
+cite span{font-size:14px;color:var(--mute)}
+.qside{padding-top:82px;display:grid}
+.qside blockquote{padding:0 0 36px}
+.qside blockquote+blockquote{padding-top:36px;border-top:1px solid rgba(28,26,30,.2)}
+.qside p{font:italic 400 clamp(22px,2vw,28px)/1.28 var(--serif);margin-bottom:18px}
+@media(max-width:860px){.qgrid{grid-template-columns:minmax(0,1fr)}.qside{padding-top:8px;border-top:1px solid rgba(28,26,30,.2)}.qside blockquote:first-child{padding-top:32px}}
+
+/* faq */
+.faq .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px)}
+.faq h2 em{color:var(--red)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:400 clamp(22px,2vw,28px)/1.2 var(--display);letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:22px;height:22px;color:var(--red);transition:transform .4s var(--ease);margin-top:6px}
+details[open] summary svg{transform:rotate(45deg)}
+details[open] summary{color:var(--red)}
+details p{color:var(--mute);padding-bottom:26px;margin:0}
+@media(max-width:860px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+
+/* cta */
+.cta{background:var(--red);color:#fff;text-align:center}
+.cta .mark{color:#fff}
+.cta h2{font-size:clamp(46px,6.4vw,104px);font-weight:400;line-height:.95;max-width:14ch;margin:22px auto 26px}
+.cta h2 em{color:var(--gold)}
+.cta p{margin-inline:auto;color:rgba(255,255,255,.84)}
+.cta .ctas{justify-content:center}
+.cta a.mail{color:#fff;font-weight:600}
+.cta .facts{list-style:none;padding:0;margin:28px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.cta .facts li{font-size:14px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.12);color:#fff}
+.cal{margin:44px auto 0;max-width:1040px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.cal:empty{display:none}
+.cal iframe{display:block;width:100%;height:680px;border:0}
+@media(max-width:700px){.cal iframe{height:760px}}
+footer{background:var(--ink);color:#bdb7ba;font-size:15px}
+footer .in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:36px;padding-block:72px 40px}
+footer .logo{--s:58px;color:#fff}footer .logo b i{color:var(--gold)}
+footer h4{color:#fff;font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:6px 0 18px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .say{font:italic 300 26px/1.2 var(--serif);color:#f3eee8;margin-top:18px;max-width:22ch}
+.legal{border-top:1px solid #34313a;padding-block:22px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}footer .in>div:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script src="/proposals/track.js" data-proposal="leon-consulting" data-page="homepage" defer></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="in hd">
+    <a class="logo" href="#top"><b>Le<i>ó</i>n</b><span>Consulting</span></a>
+    <nav class="m" aria-label="Main">
+      <a href="#services" data-i="n1">Services</a><a href="#work" data-i="n2">Work</a><a href="#speaking" data-i="n3">Speaking</a><a href="#journey" data-i="n4">About</a><a href="#faq" data-i="n5">FAQ</a><span class="ind" aria-hidden="true"></span>
+    </nav>
+    <div class="lang" role="group" aria-label="Language"><button id="en" type="button" aria-pressed="true" lang="en"><span class="l">English</span><span class="s">EN</span></button><button id="es" type="button" aria-pressed="false" lang="es"><span class="l">Español</span><span class="s">ES</span></button></div>
+    <a class="btn p" href="#book" data-i="book">Book a call</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="copy">
+    <h1><span data-i="h1a">Rooted in community.</span><em data-i="h1b">Driven by impact.</em></h1>
+    <p class="echo" lang="es" id="echo"><span>Con raíces en la comunidad.</span><span>Impulsada por los resultados.</span></p>
+    <p class="lede" data-i="lede">Bilingual equity strategy for clinics, nonprofits, foundations and local governments, turning good intentions into plans, programs and systems that last.</p>
+    <div class="ctas">
+      <a class="btn p" href="#book"><span data-i="cta1">Book a free 30-minute call</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="ul" href="#work" data-i="cta2">See the work</a>
+    </div>
+  </div>
+  <figure class="photo" style="margin:0">
+    <img src="/proposals/leon-consulting/homepage/img/ximena-portrait.webp" width="1200" height="1603" alt="Ximena Rebolledo León, founder of León Consulting" fetchpriority="high">
+    <figcaption class="tag"><b>Ximena Rebolledo León, RN</b><span data-i="tag">Founder · Telluride, Colorado</span></figcaption>
+  </figure>
+</section>
+
+<section class="proof" aria-label="Endorsements">
+  <div class="in">
+    <div class="top">
+      <span class="mark" data-i="proof">Endorsed by leaders at</span>
+      <em><span data-i="press">Featured in</span> <strong>CNN Health</strong>, <strong>KOTO FM</strong> &amp; <strong>The Telluride Times</strong></em>
+    </div>
+    <ul><li>Telluride Foundation</li><li>San Miguel County</li><li>Amnesty International USA</li><li>Cultivando</li></ul>
+  </div>
+</section>
+
+<section class="stats" aria-label="At a glance">
+  <div class="in">
+    <div><strong>2004</strong><span data-i="s1t">serving Telluride's communities since</span></div>
+    <div><strong>RN</strong><span data-i="s2t">registered nurse with frontline clinic experience</span></div>
+    <div><strong>2</strong><span data-i="s3t">languages in every engagement</span></div>
+    <div><strong>CAFI</strong><span data-i="s4t">co-founded in 2015 for immigrant rights and access</span></div>
+  </div>
+</section>
+
+<section class="band state">
+  <div class="in">
+    <span class="mark" data-i="ph">Why León</span>
+    <div>
+      <p class="big" data-i="pbig">You already know what needs to change. What you need is <em>a clear plan, the right partners, and the infrastructure</em> to make it last.</p>
+      <p class="sub" data-i="pbody">We work alongside your team to design the plan, build the coalition, remove barriers to access and strengthen the systems behind your mission, in English and Spanish, with the people you serve at the table.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band svc" id="services">
+  <div class="in">
+    <div class="grid">
+      <div class="pin">
+        <div class="top"><h2 data-i="sh">What we <em>do</em></h2><span class="mark" data-i="sart">Photography by Ximena</span></div>
+        <figure class="stage" style="margin:0" id="stage"></figure>
+      </div>
+      <ol id="svclist"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band case" id="work">
+  <div class="in">
+    <div>
+      <span class="mark" data-i="clabel">Featured work · Telluride Regional Medical Center</span>
+      <h2 data-i="ch">A bilingual access role that <em>outlasted its founder.</em></h2>
+      <p data-i="cp">Spanish-speaking patients were missing care because insurance, billing, transportation and interpretation were hard to navigate. Ximena designed a new position to fix that, then helped raise the money to fund it.</p>
+      <a class="btn w" href="#book" style="margin-top:18px" data-i="cbtn">Talk about your access gaps</a>
+    </div>
+    <dl>
+      <div><dt data-i="d1">The challenge</dt><dd data-i="d1b">Good services were going unused because they weren't built for, or with, the people they were meant to serve.</dd></div>
+      <div><dt data-i="d2">The approach</dt><dd data-i="d2b">Created the Bilingual Health Access Facilitator role, made the case to leadership and funders, and helped hire the first facilitator.</dd></div>
+      <div><dt data-i="d3">The result</dt><dd data-i="d3b">The role is still running today, helping patients with insurance, billing, transportation and interpreter services.</dd></div>
+    </dl>
+  </div>
+  <div class="in story">
+    <figure class="s1"><img src="/proposals/leon-consulting/homepage/img/tmc-steps.webp" width="1300" height="868" loading="lazy" alt="Ximena in scrubs and a mask, sitting on the steps of Telluride Regional Medical Center"><figcaption data-i="tcap">Outside Telluride Regional Medical Center</figcaption></figure>
+    <figure class="s2"><img src="/proposals/leon-consulting/homepage/img/tmc-scrubs.webp" width="800" height="1219" loading="lazy" alt="Care team member in blue scrubs at Telluride Regional Medical Center"></figure>
+    <div class="s3">
+      <p class="known" data-i="tknown">Patients called her <em>“Nurse Ximena.”</em> She recorded Spanish-language health videos and answered texts late into the night so no one fell through the cracks.</p>
+      <blockquote><p data-i="tq">“Your legacy isn’t just the positions you’ve filled; it’s the doors you’ve opened, the lives you’ve changed, and the model of care you established.”</p><cite data-i="tqc">Telluride Medical Center</cite></blockquote>
+      <a class="more" href="https://www.tellmed.org/access-matters-saying-farewell-to-ximena-rebolledo-leon" target="_blank" rel="noopener" data-i="tmore">Read the full tribute</a>
+    </div>
+  </div>
+  <div class="in news">
+    <span class="mark" data-i="press1">In the news</span>
+    <ul>
+      <li><a href="https://www.tellmed.org/access-matters-saying-farewell-to-ximena-rebolledo-leon" target="_blank" rel="noopener"><small>Telluride Medical Center · Access Matters</small><b>Saying Farewell to Ximena Rebolledo León</b><span data-i="p1d">The medical center's tribute</span></a></li>
+      <li><a href="https://www.telluridenews.com/news/article_39738716-a9dd-11eb-9fe8-a76e13cb695f.html" target="_blank" rel="noopener"><small>The Telluride Times · April 2021</small><b>“Ximena and Andrés are amazing”</b><span data-i="p2d">Behind the county's Latino vaccine outreach</span></a></li>
+      <li><a href="https://koto.org/news/things-fall-into-place-with-health-access-facilitator/" target="_blank" rel="noopener"><small>KOTO FM · October 2022</small><b>Things Fall into Place with Health Access Facilitator</b><span data-i="p3d">Radio feature on the role she created, with audio</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="speak" id="speaking">
+  <img src="/proposals/leon-consulting/homepage/img/liderAMOS-emcee.webp" width="1500" height="1000" loading="lazy" alt="Ximena emceeing on stage at the LIDERAMOS National Leadership Symposium">
+  <div class="in">
+    <span class="mark" data-i="kmark">Keynotes · Emcee · Workshops</span>
+    <h2 data-i="kh">On stage, in <em>both languages.</em></h2>
+    <p data-i="kp">Ximena emceed the 2026 LIDERAMOS National Leadership Symposium. She reads a room, keeps it honest and sends people home with next steps.</p>
+    <ul id="formats"></ul>
+    <a class="btn w" href="#book" data-i="kbtn">Invite Ximena to speak</a>
+  </div>
+  <span class="cred" data-i="kcredit">Photos: Flor Canales, FCM Strategies</span>
+</section>
+<img class="crowd" src="/proposals/leon-consulting/homepage/img/liderAMOS-group.webp" width="1600" height="556" loading="lazy" alt="Attendees of the 2026 LIDERAMOS National Leadership Symposium">
+
+<section class="band jour" id="journey">
+  <div class="in">
+    <div class="intro"><span class="mark" data-i="jm">The founder</span><h2 style="margin-top:18px" data-i="jh">From Santiago to Telluride, <em>one community at a time.</em></h2></div>
+    <div class="grid">
+      <div class="dial" aria-hidden="true">
+        <span class="mark" data-i="jdial">Her journey</span>
+        <div class="year" id="year">Age 9</div>
+        <div class="place" id="place">Santiago, Chile</div>
+        <div class="track" id="track"></div>
+      </div>
+      <div id="chaps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band proc">
+  <div class="in">
+    <h2 data-i="prh">Comprehend the past. Embrace the present. <em>Shape the future.</em></h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band quotes">
+  <div class="in">
+    <div class="qgrid">
+    <blockquote style="margin:0"><span class="qmark" aria-hidden="true">“</span><p class="qmain" style="text-indent:0" data-i="q1">She does not speak about equity from a distance; she lives it.</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-jason.webp" width="400" height="400" alt="Jason Corzine" loading="lazy"><b>Jason Corzine</b><span data-i="q1c">President &amp; CEO, Telluride Foundation</span></cite></blockquote>
+    <div class="qside">
+      <blockquote style="margin:0"><p data-i="q2">“Working with Ximena is a masterclass in collaboration and strategic clarity.”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-olga.webp" width="400" height="400" alt="Olga Gonzalez" loading="lazy"><b>Olga Gonzalez</b><span data-i="q2c">CEO, Cultivando</span></cite></blockquote>
+      <blockquote style="margin:0"><p data-i="q4">“Ximena's approach to her work on equity and inclusion has tremendously shaped and transformed how organizations in rural communities in Southwest Colorado approach their work…”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-karla.webp" width="400" height="400" alt="Karla Gonzales Garcia" loading="lazy"><b>Karla Gonzales Garcia</b><span data-i="q4c">Amnesty International USA</span></cite></blockquote>
+      <blockquote style="margin:0"><p data-i="q3">“Both a strategic thinker and a detail-oriented administrator who adds high value to every team.”</p><cite><img class="av" src="/proposals/leon-consulting/homepage/img/q-anne.webp" width="400" height="400" alt="Anne Brown" loading="lazy"><b>Anne Brown</b><span data-i="q3c">San Miguel County Commissioner</span></cite></blockquote>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="in">
+    <h2 data-i="fh">Questions, <em>answered</em></h2>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<section class="band cta" id="book">
+  <div class="in">
+    <span class="mark" data-i="bm">Free 30-minute conversation</span>
+    <h2 data-i="bh">Ready to move from commitment <em>to action?</em></h2>
+    <p data-i="bp">Tell us where you are and where you want to be. We'll tell you honestly whether we're the right fit.</p>
+    <div class="ctas">
+      <a class="btn w" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1A3ITwMQyzpJ4iC6Vb2nnGAMw-fYxLeU7bSRfmoNgE9ck_i_GCpiNIV472h2YPEfw3f29DVWBD" target="_blank" rel="noopener" data-i="bbtn">Choose a time</a>
+      <span><span data-i="bor">or email</span> <a class="mail" href="mailto:ximena@leonconsulting.org">ximena@leonconsulting.org</a></span>
+    </div>
+    <ul class="facts"><li data-i="bf1">30 minutes, free</li><li data-i="bf2">Google Meet video call</li><li data-i="bf3">In English or Spanish</li><li data-i="bf4">Times shown in your time zone</li></ul>
+    <div class="cal" id="cal" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1A3ITwMQyzpJ4iC6Vb2nnGAMw-fYxLeU7bSRfmoNgE9ck_i_GCpiNIV472h2YPEfw3f29DVWBD?gv=true"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <div><a class="logo" href="#top"><b>Le<i>ó</i>n</b><span>Consulting</span></a><p class="say" data-i="ft">Rooted in community. Driven by impact.</p></div>
+    <div><h4 data-i="f1">Services</h4><ul id="fsvc"></ul></div>
+    <div><h4 data-i="f2">Company</h4><ul><li><a href="#work" data-i="n2">Work</a></li><li><a href="#speaking" data-i="n3">Speaking</a></li><li><a href="#journey" data-i="n4">About</a></li><li><a href="#faq" data-i="n5">FAQ</a></li></ul></div>
+    <div><h4 data-i="f3">Contact</h4><ul><li>ximena@leonconsulting.org</li><li>Telluride, Colorado</li><li><a href="#book" data-i="book">Book a call</a></li></ul></div>
+  </div>
+  <div class="in legal"><span>© 2026 León Consulting</span><span>English · Español</span></div>
+</footer>
+
+<script>
+{
+const IMG={plan:'roots-tree',health:'red-ginger',belong:'water-lily',coal:'white-dahlia',fac:'orange-bloom'};
+const T={
+ en:{svc:[
+  ["plan","Strategic planning","One- to five-year plans with measurable outcomes, built by listening to staff, board and community.",["Retreats","Full plans","Implementation"],"Roots, photographed by Ximena"],
+  ["health","Health equity & access","Programs and roles that help patients actually reach care across language and cultural barriers.",["Clinics","FQHCs","Patient navigation"],"Red ginger, photographed by Ximena"],
+  ["belong","Belonging & culture","Honest assessment, board alignment and concrete changes to how decisions get made.",["Assessments","Boards","Equity practice"],"Water lily, photographed by Ximena"],
+  ["coal","Coalition building","Bringing community members, funders and agencies together around shared goals.",["Partnerships","Funding strategy","Advocacy"],"Dahlia, photographed by Ximena"],
+  ["fac","Facilitation & keynotes","Workshops, retreats, panels and keynotes in English and Spanish.",["Keynotes","Emcee","Workshops"],"Photographed by Ximena"]],
+  formats:["Keynotes","Emcee","Workshops","Retreats","Panels","Community conversations"],
+  steps:[["Listen","A focused video meeting where we connect and start to understand your vision for the future."],["Collaborate","We get to know your organization, talk with your key people and stakeholders, and design a path that fits your goals and resources."],["Create impact","Ongoing check-ins, progress reviews and accountability that move ideas into action."]],
+  chaps:[["Age 9","Santiago, Chile","Arriving","Her family moved to the United States, speaking only Spanish. She learned early how much it matters when someone meets you in your own language."],
+   ["2000","Charleston & Yosemite","Curiosity","A geology degree from the College of Charleston, then a summer as a search-and-rescue volunteer in Yosemite."],
+   ["2004","Telluride","The classroom","Teaching high school math, and making sure every student, especially Spanish speakers, had what they needed to learn."],
+   ["10 yrs","Latino homes","Home visits","As a parent educator she saw how often good services go unused because they aren't built for, or by, the people they serve."],
+   ["2012","The clinic","Nursing","Nephrology, triage and primary care, then nursing supervisor at a federally qualified health center."],
+   ["2015","The community","Organizing","Co-founded Collaborative Action for Immigrants (CAFI) for immigrant rights, access to care and equitable education."],
+   ["Today","León Consulting","The work","Helping communities, clinics, nonprofits and local governments turn good intentions into lasting action."]],
+  faq:[["Do you work in Spanish?","Yes. Every engagement can run in English, Spanish or both, from community listening sessions to board retreats."],["Who do you work with?","Clinics, nonprofits, foundations, schools, local governments and community coalitions, especially those serving rural and Latino communities."],["Where are you based?","Telluride, Colorado. We work across Southwest Colorado, and first conversations happen by video."],["How do we get started?","Book a free 30-minute exploratory call. We'll talk about your goals and whether there's a fit."]],
+  echo:["Con raíces en la comunidad.","Impulsada por los resultados."],echoLang:"es"},
+ es:{svc:[
+  ["plan","Planificación estratégica","Planes de uno a cinco años con resultados medibles, creados escuchando al personal, la junta directiva y la comunidad.",["Retiros","Planes integrales","Implementación"],"Raíces, fotografiadas por Ximena"],
+  ["health","Equidad y acceso a la salud","Programas y puestos que ayudan a los pacientes a recibir atención a pesar de las barreras de idioma y cultura.",["Clínicas","FQHC","Navegación de pacientes"],"Jengibre rojo, fotografiado por Ximena"],
+  ["belong","Pertenencia y cultura","Evaluación honesta, alineación de la junta y cambios concretos en la forma de tomar decisiones.",["Evaluaciones","Juntas","Práctica de equidad"],"Nenúfar, fotografiado por Ximena"],
+  ["coal","Construcción de coaliciones","Reunimos a la comunidad, financiadores y agencias en torno a objetivos compartidos.",["Alianzas","Financiamiento","Abogacía"],"Dalia, fotografiada por Ximena"],
+  ["fac","Facilitación y conferencias","Talleres, retiros, paneles y conferencias en español e inglés.",["Conferencias","Maestra de ceremonias","Talleres"],"Fotografiada por Ximena"]],
+  formats:["Conferencias","Maestra de ceremonias","Talleres","Retiros","Paneles","Conversaciones comunitarias"],
+  steps:[["Escuchar","Una videollamada enfocada para conectar y empezar a conocer su visión de futuro."],["Colaborar","Conocemos a fondo su organización, hablamos con su personal clave y las partes interesadas, y diseñamos un camino a la medida de sus metas y recursos."],["Crear impacto","Seguimiento continuo, revisiones de avance y rendición de cuentas para convertir las ideas en acción."]],
+  chaps:[["9 años","Santiago, Chile","La llegada","Su familia se mudó a Estados Unidos hablando solo español. Aprendió desde muy joven lo importante que es que alguien se comunique contigo en tu propio idioma."],
+   ["2000","Charleston y Yosemite","La curiosidad","Un título en Geología del College de Charleston y un verano como voluntaria de búsqueda y rescate en Yosemite."],
+   ["2004","Telluride","El aula","Profesora de matemáticas de secundaria, asegurándose de que cada estudiante, especialmente los hispanohablantes, tuviera lo necesario para aprender."],
+   ["10 años","Hogares latinos","Visitas a domicilio","Como educadora de padres vio cuántas veces los buenos servicios quedan sin usar porque no fueron diseñados para, ni por, las personas a quienes sirven."],
+   ["2012","La clínica","Enfermería","Nefrología, triaje y atención primaria, y luego supervisora de enfermería en un centro de salud con calificación federal."],
+   ["2015","La comunidad","Organización","Cofundó Collaborative Action for Immigrants (CAFI) por los derechos de los inmigrantes, el acceso a la salud y una educación equitativa."],
+   ["Hoy","León Consulting","El trabajo","Ayuda a comunidades, clínicas, organizaciones y gobiernos locales a convertir buenas intenciones en acciones duraderas."]],
+  faq:[["¿Trabajan en español?","Sí. Cada proyecto puede realizarse en español, inglés o ambos, desde sesiones de escucha comunitaria hasta retiros de la junta directiva."],["¿Con quién trabajan?","Clínicas, organizaciones sin fines de lucro, fundaciones, escuelas, gobiernos locales y coaliciones comunitarias, especialmente las que sirven a comunidades rurales y latinas."],["¿Dónde están ubicados?","En Telluride, Colorado. Trabajamos en todo el suroeste de Colorado, y las primeras conversaciones son por videollamada."],["¿Cómo empezamos?","Agende una llamada exploratoria gratuita de 30 minutos. Hablaremos de sus metas y de si hay una buena colaboración posible."]],
+  echo:["Rooted in community.","Driven by impact."],echoLang:"en"},
+ esText:{n1:"Servicios",n2:"Trabajo",n3:"Conferencias",n4:"Sobre mí",n5:"Preguntas",book:"Agendar llamada",
+  h1a:"Con raíces en la comunidad.",h1b:"Impulsada por los resultados.",lede:"Estrategia de equidad bilingüe para clínicas, organizaciones sin fines de lucro, fundaciones y gobiernos locales, que convierte buenas intenciones en planes, programas y sistemas duraderos.",
+  cta1:"Agende una llamada gratuita",cta2:"Vea nuestro trabajo",tag:"Fundadora · Telluride, Colorado",proof:"Respaldada por líderes de",press:"Destacada en",
+  s1t:"al servicio de las comunidades de Telluride desde",s2t:"enfermera registrada con experiencia clínica",s3t:"idiomas en cada proyecto",s4t:"cofundada en 2015 por los derechos y el acceso de los inmigrantes",
+  ph:"Por qué León",pbig:"Usted ya sabe qué debe cambiar. Lo que necesita es <em>un plan claro, las alianzas adecuadas y la infraestructura</em> para que el cambio perdure.",
+  pbody:"Trabajamos codo a codo con su equipo para diseñar el plan, formar la coalición, eliminar barreras de acceso y fortalecer los sistemas que sustentan su misión, en español e inglés, con las personas a quienes sirve en la mesa.",
+  sh:"Lo que <em>hacemos</em>",sart:"Fotografía de Ximena",clabel:"Trabajo destacado · Telluride Regional Medical Center",ch:"Un puesto bilingüe de acceso que <em>perdura más allá de su fundadora.</em>",
+  cp:"Los pacientes hispanohablantes perdían atención porque era difícil navegar los seguros, la facturación, el transporte y la interpretación. Ximena diseñó un nuevo puesto para resolverlo y ayudó a recaudar los fondos para financiarlo.",cbtn:"Hablemos de sus brechas de acceso",
+  d1:"El desafío",d1b:"Servicios valiosos quedaban sin usar porque no habían sido diseñados para, ni por, las personas a quienes debían servir.",d2:"El enfoque",d2b:"Creó el puesto de Facilitadora de Acceso a la Salud Bilingüe, presentó el caso ante la dirección y los financiadores, y ayudó a contratar a la primera facilitadora.",d3:"El resultado",d3b:"El puesto sigue vigente hoy, ayudando a pacientes con seguros, facturación, transporte e interpretación.",
+  kmark:"Conferencias · Maestra de ceremonias · Talleres",kh:"En el escenario, en <em>ambos idiomas.</em>",kp:"Ximena fue maestra de ceremonias del Simposio Nacional de Liderazgo LIDERAMOS 2026. Sabe leer al público, mantiene la conversación honesta y deja a todos con próximos pasos.",kbtn:"Invite a Ximena a su evento",kcredit:"Fotos: Flor Canales, FCM Strategies",
+  jm:"La fundadora",jh:"De Santiago a Telluride, <em>una comunidad a la vez.</em>",jdial:"Su trayectoria",
+  prh:"Comprender el pasado. Abrazar el presente. <em>Dar forma al futuro.</em>",
+  q1:"No habla de la equidad desde la distancia, sino que la vive.",q1c:"Presidente y CEO, Fundación Telluride",q2:"“Trabajar con Ximena es una clase magistral de colaboración y claridad estratégica.”",q2c:"CEO, Cultivando",q3:"“Una pensadora estratégica y una administradora orientada a los detalles, que aporta un gran valor a cada equipo.”",q3c:"Comisionada del Condado de San Miguel",tcap:"Afuera del Centro Médico Regional de Telluride",tknown:"Sus pacientes la llamaban <em>“Nurse Ximena.”</em> Grababa videos de salud en español y respondía mensajes hasta tarde en la noche para que nadie quedara desatendido.",tq:"“Tu legado no son solo los puestos de trabajo en los que te has desempeñado: son las puertas que has abierto, las vidas que has cambiado y el modelo de atención que has establecido.”",tqc:"Telluride Medical Center",tmore:"Lea el homenaje completo",press1:"En las noticias",p1d:"El homenaje del centro médico",p2d:"Detrás de la campaña de vacunación para la comunidad latina del condado",p3d:"Reportaje de radio sobre el puesto que ella creó, con audio",q4:"“El enfoque de Ximena en su labor sobre equidad e inclusión ha moldeado y transformado profundamente la manera en que las organizaciones de las comunidades rurales del suroeste de Colorado abordan su trabajo…”",q4c:"Amnistía Internacional USA",
+  fh:"Preguntas <em>frecuentes</em>",bm:"Conversación gratuita de 30 minutos",bh:"¿Listos para pasar del compromiso <em>a la acción?</em>",bp:"Cuéntenos dónde está y adónde quiere llegar. Le diremos con honestidad si somos la opción adecuada.",bbtn:"Elegir un horario",bf1:"30 minutos, gratis",bf2:"Videollamada por Google Meet",bf3:"En inglés o español",bf4:"Horarios en su zona horaria",bor:"o escriba a",
+  ft:"Con raíces en la comunidad. Impulsada por los resultados.",f1:"Servicios",f2:"Empresa",f3:"Contacto"}
+};
+const $=id=>document.getElementById(id);
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>';
+const plus='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+const en={};document.querySelectorAll('[data-i]').forEach(e=>{if(!(e.dataset.i in en))en[e.dataset.i]=e.innerHTML});
+let lang='en',chapObs,svcObs;
+const mql=matchMedia('(max-width:860px)');
+function setStage(k){
+  const d=T[lang].svc,i=d.findIndex(s=>s[0]===k);
+  document.querySelectorAll('#stage img').forEach(im=>im.classList.toggle('on',im.dataset.k===k));
+  document.querySelectorAll('#svclist li').forEach(l=>l.classList.toggle('on',l.dataset.k===k));
+  const c=$('scap');if(c&&i>-1)c.textContent=d[i][4];
+}
+function render(l){
+  lang=l;const d=T[l];
+  $('stage').innerHTML=d.svc.map((s,i)=>`<img data-k="${s[0]}" class="${i?'':'on'}" src="/proposals/leon-consulting/homepage/img/${IMG[s[0]]}.webp" width="900" height="1200" alt="${s[4]}">`).join('')+`<figcaption id="scap">${d.svc[0][4]}</figcaption>`;
+  $('svclist').innerHTML=d.svc.map((s,i)=>`<li data-k="${s[0]}" class="${i?'':'on'}"><a href="#book"><img class="thumb" src="/proposals/leon-consulting/homepage/img/${IMG[s[0]]}.webp" width="900" height="1200" alt="" loading="lazy"><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3].map(t=>`<span>${t}</span>`).join('')}</div>${arrow}</a></li>`).join('');
+  $('svclist').querySelectorAll('li').forEach(li=>{const on=()=>setStage(li.dataset.k);li.addEventListener('mouseenter',on);li.addEventListener('focusin',on)});
+  $('fsvc').innerHTML=d.svc.map(s=>`<li><a href="#services">${s[1]}</a></li>`).join('');
+  $('formats').innerHTML=d.formats.map(f=>`<li>${f}</li>`).join('');
+  $('steps').innerHTML=d.steps.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+  $('chaps').innerHTML=d.chaps.map((c,i)=>`<article class="chap" data-n="${i}"><span class="mark">${c[0]} · ${c[1]}</span><h3>${c[2]}</h3><p>${c[3]}</p></article>`).join('');
+  $('track').innerHTML=d.chaps.map((c,i)=>`<span class="${i?'':'on'}">${c[2]}</span>`).join('');
+  $('year').textContent=d.chaps[0][0];$('place').textContent=d.chaps[0][1];
+  $('faqs').innerHTML=d.faq.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}${plus}</summary><p>${f[1]}</p></details>`).join('');
+  const ec=$('echo');ec.lang=d.echoLang;ec.innerHTML=d.echo.map(t=>`<span>${t}</span>`).join('');
+  document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.innerHTML=l==='es'?(T.esText[k]??en[k]):en[k]});
+  document.documentElement.lang=l;
+  $('en').setAttribute('aria-pressed',l==='en');$('es').setAttribute('aria-pressed',l==='es');
+  chapObs?.disconnect();
+  chapObs=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const n=+e.target.dataset.n,c=T[lang].chaps[n];$('year').textContent=c[0];$('place').textContent=c[1];$('track').querySelectorAll('span').forEach((s,i)=>s.classList.toggle('on',i===n))})},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('.chap').forEach(c=>chapObs.observe(c));
+  svcObs?.disconnect();
+  if(typeof pickSvc==='function'){window.svcLast='';pickSvc()}
+}
+$('en').addEventListener('click',()=>{render('en');history.replaceState(null,'','#en')});
+$('es').addEventListener('click',()=>{render('es');history.replaceState(null,'','#es')});
+render(location.hash==='#es'?'es':'en');
+const hd=$('hdr');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>20),{passive:true});hd.classList.toggle('s',scrollY>20);
+}
+</script>
+<script>
+function fitLogo(){document.querySelectorAll('.logo').forEach(l=>{const w=l.querySelector('b'),c=l.querySelector('span');c.style.letterSpacing='0';c.style.marginRight='0';const ls=(w.getBoundingClientRect().width-c.getBoundingClientRect().width)/(c.textContent.length-1);c.style.letterSpacing=ls+'px';c.style.marginRight=(-ls)+'px'})}
+document.fonts.ready.then(fitLogo);addEventListener('resize',fitLogo);
+</script>
+<script>
+{const c=document.getElementById('cal');
+ // Artifact viewers block embedded sites; there the "Choose a time" button opens the calendar instead.
+ if(c&&!/claude/.test(location.hostname)){const f=document.createElement('iframe');f.src=c.dataset.src;f.title='Book a free 30-minute call with Ximena';f.loading='lazy';c.append(f)}}
+</script>
+<script>
+{const nav=document.querySelector('nav.m'),ind=nav.querySelector('.ind'),links=[...nav.querySelectorAll('a')],
+ secs=links.map(a=>document.querySelector(a.getAttribute('href'))),end=document.getElementById('book');let cur=null,q=0;
+ const place=()=>{q=0;const y=innerHeight*.35;let i=-1;
+  secs.forEach((s,k)=>{if(s&&s.getBoundingClientRect().top<=y)i=k});
+  if(end&&end.getBoundingClientRect().top<=y)i=-1;
+  links.forEach((a,k)=>{a.classList.toggle('on',k===i);if(k===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  if(i<0){ind.style.opacity=0;cur=null;return}
+  const a=links[i];ind.style.width=a.offsetWidth+'px';ind.style.transform=`translateX(${a.offsetLeft}px)`;ind.style.opacity=1;cur=i};
+ const tick=()=>{if(!q)q=requestAnimationFrame(place)};
+ addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);
+ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setTimeout(place,50)));
+ document.fonts.ready.then(place);place();}
+</script>
+<script>
+// Highlight the service whose row is nearest 42% down the screen; the pinned photo follows it.
+var svcQ=0,svcLast='';
+function pickSvc(){svcQ=0;const ls=[...document.querySelectorAll('#svclist li')];if(!ls.length)return;
+ const sec=document.getElementById('services').getBoundingClientRect();if(sec.bottom<0||sec.top>innerHeight)return;
+ const y=innerHeight*.42;let best=ls[0],d=1e9;
+ ls.forEach(l=>{const r=l.getBoundingClientRect(),c=Math.abs((r.top+r.bottom)/2-y);if(c<d){d=c;best=l}});
+ if(best.dataset.k!==svcLast){svcLast=best.dataset.k;setStage(best.dataset.k)}}
+addEventListener('scroll',()=>{if(!svcQ)svcQ=requestAnimationFrame(pickSvc)},{passive:true});
+</script>
+</body>
+</html>

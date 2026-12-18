@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website proposal for León Consulting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121317);--ink:light-dark(#16171d,#ecebe8);--mute:light-dark(#5b5d66,#a3a5ad);
+--plane:light-dark(#efeeeb,#1c1d22);--line:light-dark(#dcdad5,#2c2e35);
+--red:light-dark(#9b1b30,#e8566f);--redfield:#9b1b30;--gold:#f0b429}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:24px;line-height:1.15}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--red);text-underline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--mute)}
+small,.note{font-size:13px;color:var(--mute)}
+nav.scroll{display:flex;gap:4px;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap}
+nav.scroll a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--plane)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.scroll{overflow-x:auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--redfield);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#7d0e24}
+.btn.w{background:#fff;color:var(--redfield)}.btn.w:hover{background:var(--gold);color:#16171d}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:880px;gap:clamp(24px,4vw,56px);align-items:end}
+.hero .me{border-radius:16px;overflow:hidden;background:var(--redfield);padding-top:24px}
+.hero .me img{width:100%}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .me{display:none}}
+
+.shot{padding-inline:max(5vw,16px);padding-bottom:clamp(48px,6vw,88px)}
+.shot figure{margin:0 auto;max-width:1180px}
+.frame{border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(60,10,20,.55),0 0 0 1px var(--line);background:#fff}
+.bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#e9e7e3}
+.bar i{width:11px;height:11px;border-radius:50%;background:#c9c6c0}
+.bar span{margin-left:10px;font-size:12px;color:#6b6d75;background:#fff;border-radius:6px;padding:2px 12px}
+.shot figcaption{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:20px}
+
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin:8px 0 28px}
+.figs div{padding:20px 16px 20px 0;border-bottom:1px solid var(--line)}
+.figs strong{display:block;font-family:"Instrument Serif",serif;font-size:clamp(36px,4.4vw,54px);font-weight:400;line-height:1;color:var(--red)}
+.figs span{font-size:14px}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.issues .fix{margin-top:10px;color:var(--ink);display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:baseline}
+.issues .fix b{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);white-space:nowrap}
+.issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.issues div{padding:18px 0;border-bottom:1px solid var(--line)}
+.issues h3{margin-bottom:4px}
+.issues p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:760px){.issues{grid-template-columns:minmax(0,1fr)}}
+
+.plane{background:var(--plane)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.cols,.cols2{grid-template-columns:minmax(0,1fr)}}
+ul.tight{padding-left:18px;margin:0}ul.tight li{margin-bottom:8px}
+.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:20px}
+.node{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.node h3{font-size:18px;margin-bottom:6px}
+.node ul{margin:0;padding-left:16px;font-size:14px;color:var(--mute)}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.sw div{flex:1 1 140px;border-radius:12px;padding:44px 12px 12px;font-size:13px}
+
+.redband{background:var(--redfield);color:#fff}
+.redband p,.redband li{color:#fbe3e8}
+.redband .note{color:#f6c9d2}
+
+
+.bill{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:12px}
+@media(max-width:860px){.bill{grid-template-columns:minmax(0,1fr)}}
+.grp h3{font-size:28px;margin-bottom:10px}
+.lines{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.lines li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.lines b{font-weight:600;font-size:16px}
+.lines span{color:var(--mute);font-size:15px}
+.grp+.grp .lines li{grid-template-columns:minmax(0,9.5em) minmax(0,1fr)}
+@media(max-width:600px){.lines li{grid-template-columns:minmax(0,1fr)}}
+.total{display:flex;align-items:baseline;gap:14px;padding-top:16px;border-top:2px solid var(--ink);margin-top:-1px}
+.total span{font:400 40px/1 "Instrument Serif",serif;color:var(--mute)}
+.total b{font:400 clamp(52px,6vw,72px)/1 "Instrument Serif",serif;color:var(--red);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.total small{font-size:15px}
+.report{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:20px}
+.report div{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.report h3{font-size:18px;margin-bottom:8px}
+.report ul{margin:0;padding-left:16px;font-size:15px;color:var(--mute)}
+
+.steps{display:grid;gap:0;margin-top:12px;border-top:2px solid var(--ink)}
+.step{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.step b{font-family:"Instrument Serif",serif;font-size:19px}
+@media(max-width:600px){.step{grid-template-columns:minmax(0,1fr);gap:2px}}
+.road{display:grid;gap:10px;margin-top:18px}
+.row{display:grid;grid-template-columns:270px minmax(0,1fr);gap:18px;align-items:center}
+.lbl strong{display:block;font-size:15px}
+.lbl span{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.track{position:relative;height:28px;background:var(--plane);border-radius:8px}
+.seg{position:absolute;top:0;bottom:0;border-radius:8px;background:var(--redfield);color:#fff;font-size:13px;display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+.seg.g{background:var(--gold);color:#16171d}
+.scale{display:grid;grid-template-columns:270px minmax(0,1fr);gap:14px;font-size:12px;color:var(--mute)}
+.scale div:last-child{display:flex;justify-content:space-between}
+@media(max-width:600px){.row,.scale{grid-template-columns:minmax(0,1fr)}.scale div:first-child{display:none}}
+footer{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script src="/proposals/track.js" data-proposal="leon-consulting" data-page="proposal" defer></script>
+</head>
+<body>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#design">The design</a><a href="#fixes">What it fixes</a><a href="#plan">The plan</a><a href="#found">Getting found</a><a href="#reports">Monthly report</a><a href="#timeline">Timeline</a><a href="#next">Next steps</a><a href="#cost">Cost</a>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <small>A website proposal for León Consulting · December 2026</small>
+      <h1>A new website for León Consulting</h1>
+      <p class="lede">A rebuild of leonconsulting.org as one site in English and Spanish that says clearly what you do, shows who vouches for you, and is set up so Google and AI assistants can find and recommend you. Below are the design, what the new site fixes, the plan, the timeline and the cost.</p>
+      <a class="btn" href="/proposals/leon-consulting/homepage">See your new homepage →</a>
+    </div>
+  </div>
+</header>
+
+<section class="shot" id="design" aria-label="Homepage design preview">
+  <figure>
+    <div class="frame">
+      <div class="bar"><i></i><i></i><i></i><span>leonconsulting.org</span></div>
+      <img src="/proposals/leon-consulting/img/concept-desktop.webp" width="1600" height="967" alt="Proposed León Consulting homepage: the headline 'Rooted in community. Driven by impact.' beside Ximena's portrait">
+    </div>
+    <figcaption>
+      <p style="margin:0"><strong>The proposed homepage.</strong> Your portrait, your words and your colours, with an English / Español switch in the header. The full page scrolls through services, the TMC story, your stage work, your timeline, testimonials and booking.</p>
+      <a class="btn" href="/proposals/leon-consulting/homepage">Open the full design</a>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="band plane" id="fixes">
+  <div class="wrap">
+    <h2>What the new site fixes</h2>
+    <p class="lede">I went through all 23 pages. The content has real substance. The problems are in how it's organised and in what search engines can see, and each one is handled in the new build.</p>
+    <div class="figs">
+      <div><strong>0 / 23</strong><span>pages have a search description</span></div>
+      <div><strong>53 / 53</strong><span>images have no alt text</span></div>
+      <div><strong>13</strong><span>main headings on the homepage (Google expects 1)</span></div>
+      <div><strong>6</strong><span>pages no visitor can reach</span></div>
+    </div>
+    <div class="issues">
+      <div><h3>AI assistants are locked out</h3><p>A default Squarespace setting blocks ChatGPT, Claude, Gemini and others from reading the site, so they can't recommend you.</p><p class="fix"><b>New site</b><span>AI crawlers are let in, the site is submitted to Google and Bing, and each service page opens with clear, quotable answers.</span></p></div>
+      <div><h3>Both languages on top of each other</h3><p>English and Spanish share the same pages and every menu item appears twice. Google can't tell which page is which language.</p><p class="fix"><b>New site</b><span>Two mirrored sites, English at <code>/</code> and Spanish at <code>/es/</code>, with one English / Español switch and the right language tags.</span></p></div>
+      <div><h3>Your best proof is buried</h3><p>The testimonials, the CNN Health feature and the LIDERAMOS stage are several clicks deep, or on pages that aren't linked at all.</p><p class="fix"><b>New site</b><span>Endorsements under the headline, testimonials with photos, the TMC story, your press coverage and your stage work, all on the homepage.</span></p></div>
+      <div><h3>The first screen doesn't say what you do</h3><p>Visitors see a slogan and a flower photo, but not who you help, how, or how to start.</p><p class="fix"><b>New site</b><span>Who you help and how, said plainly on the first screen, with one button to book a free call.</span></p></div>
+      <div><h3>Search engines see almost nothing</h3><p>No page has a search description, no image has alt text, and the homepage has 13 main headings.</p><p class="fix"><b>New site</b><span>A title and description on every page, alt text on every image, one main heading per page, and structured facts about you and your services.</span></p></div>
+      <div><h3>Two pages need care</h3><p>The Health Equity page is TMC's farewell post about you, in the third person. The Antiracism page uses Decolonize Design's framework without credit.</p><p class="fix"><b>New site</b><span>Both rewritten in your voice, with credit and links to the originals.</span></p></div>
+      <div><h3>Small things add up</h3><p>A broken link, a services tile that goes nowhere, six pages no visitor can reach, unclear addresses and a few typos.</p><p class="fix"><b>New site</b><span>Five clear menu links, clean addresses, every old link redirected, and every page checked in both languages before launch.</span></p></div>
+      <div><h3>Booking is a separate step</h3><p>The calendar lives on its own page, away from the services people are reading about.</p><p class="fix"><b>New site</b><span>Your Google calendar is built into the homepage, and we track which pages lead to booked calls.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="plan">
+  <div class="wrap">
+    <h2>The plan</h2>
+    <div class="cols">
+      <div>
+        <h3>One clear offer</h3>
+        <p>Bilingual equity strategy for organisations that serve rural and Latino communities. It's said plainly on the first screen, with one button: book a free 30-minute call.</p>
+      </div>
+      <div>
+        <h3>Two full sites, kept in step</h3>
+        <p>English at <code>/</code>, Spanish at <code>/es/</code>, mirrored page for page, with a single EN / ES switch. Each language is written to read naturally, not as a word-for-word translation.</p>
+      </div>
+      <div>
+        <h3>Proof up front</h3>
+        <p>Named endorsements right under the headline. The TMC Bilingual Health Access role becomes a proper case study. Your stage work gets its own section.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:36px">The new structure: 9 menu links become 5</h3>
+    <div class="tree">
+      <div class="node"><h3>Services</h3><ul><li>Strategic planning</li><li>Health equity &amp; access</li><li>Belonging &amp; culture</li><li>Coalition building</li><li>Facilitation &amp; keynotes</li></ul></div>
+      <div class="node"><h3>Work</h3><ul><li>TMC case study</li><li>CAFI</li><li>Testimonials</li></ul></div>
+      <div class="node"><h3>Speaking</h3><ul><li>Formats, topics, LIDERAMOS</li><li>Press</li></ul></div>
+      <div class="node"><h3>About</h3><ul><li>Your story</li><li>How we partner</li></ul></div>
+      <div class="node"><h3>Book a call</h3><ul><li>Scheduler and contact form together</li></ul></div>
+    </div>
+    <p class="note" style="margin-top:12px">Every current page address will redirect to its new home, so no existing link or bookmark breaks.</p>
+
+    <h3 style="margin-top:36px">The look</h3>
+    <p>Crimson taken from your own red ginger photographs, on warm off-white, with Instrument Serif headlines and Inter text. The logo sets León with the accent on the ó in crimson. Your flower photography becomes part of the brand, not stock filler.</p>
+    <div class="sw">
+      <div style="background:#9b1b30;color:#fff">Crimson</div>
+      <div style="background:#1c1a1e;color:#fff">Ink</div>
+      <div style="background:#f8f4ee;color:#1c1a1e;border:1px solid var(--line)">Paper</div>
+      <div style="background:#f2d9d6;color:#1c1a1e">Blush</div>
+      <div style="background:#e2a93b;color:#1c1a1e">Marigold</div>
+    </div>
+  </div>
+</section>
+
+<section class="band plane" id="found">
+  <div class="wrap cols2">
+    <div>
+      <h2>Getting found on Google, and by AI</h2>
+      <p class="lede">More and more, people ask ChatGPT or Google's AI “who's a good bilingual health equity consultant in Colorado?” The aim is for your name to come back.</p>
+      <p>Assistants recommend sources they're allowed to read, that state facts clearly, and that agree with what the rest of the web says about you. The plan covers all three.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>Unlock</b><span>Let AI crawlers in. Fix the sitemap. Submit to Google and Bing (Bing feeds ChatGPT search).</span></div>
+      <div class="step"><b>Foundations</b><span>A search title and description on every page, alt text on every image, one main heading per page, and correct language tags so Google shows the Spanish pages to Spanish searchers.</span></div>
+      <div class="step"><b>Structured facts</b><span>Behind-the-scenes code that tells search engines who you are (RN, founder, bilingual, Telluride) and what you offer.</span></div>
+      <div class="step"><b>Answers</b><span>FAQ blocks and clear opening lines on each service page: the format AI tools quote.</span></div>
+      <div class="step"><b>Consistency</b><span>A Google Business Profile, and the same name, description and links on LinkedIn, speaker bios and partner sites.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="reports">
+  <div class="wrap">
+    <h2>The monthly report</h2>
+    <p class="lede">A one-page summary in your inbox each month, in plain language, with what changed, what's working and three things to do next.</p>
+    <p><a class="btn" href="/proposals/leon-consulting/report">See a sample report →</a></p>
+    <div class="report">
+      <div><h3>Visitors</h3><ul><li>Visitors and visits, new vs. returning</li><li>English vs. Spanish readers</li><li>Phone vs. computer, and location</li><li>Most-read pages</li></ul></div>
+      <div><h3>How people find you</h3><ul><li>Google, AI assistants, social, email, direct</li><li>Visits from ChatGPT, Perplexity, Gemini and others</li><li>Which partner sites send people your way</li></ul></div>
+      <div><h3>Google search</h3><ul><li>How often you appear and get clicked</li><li>The searches that found you, in both languages</li><li>Average ranking for your key phrases</li></ul></div>
+      <div><h3>AI visibility</h3><ul><li>A monthly test of about 10 real questions in ChatGPT, Claude, Gemini and Perplexity</li><li>Whether you're named or linked, and how that changes over time</li></ul></div>
+      <div><h3>Leads</h3><ul><li>Calls booked</li><li>Contact form messages</li><li>Email link clicks</li><li>Which pages led to each enquiry</li></ul></div>
+      <div><h3>Google Business Profile</h3><ul><li>Profile views and searches</li><li>Website clicks and direction requests</li></ul></div>
+      <div><h3>Site health</h3><ul><li>Uptime and page speed</li><li>Broken links found and fixed</li><li>Updates made that month</li></ul></div>
+      <div><h3>Reputation</h3><ul><li>New sites linking to you</li><li>New press mentions or reviews</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band plane" id="timeline">
+  <div class="wrap">
+    <h2>Timeline: about 2 weeks to launch</h2>
+    <div class="scale"><div></div><div><span>Day 1</span><span>Day 5</span><span>Day 10</span><span>Day 14</span></div></div>
+    <div class="road" id="road"></div>
+    <p class="note" style="margin-top:14px">This assumes you can review copy and the Spanish pages within a day or two.</p>
+  </div>
+</section>
+
+<section class="band" id="next">
+  <div class="wrap cols2">
+    <div>
+      <h2>Next steps</h2>
+      <div class="steps">
+        <div class="step"><b>Look</b><span>Open the homepage design and switch it to Spanish. Note anything that doesn't feel like you.</span></div>
+        <div class="step"><b>Talk</b><span>A 30-minute call to go through your questions and the decisions on the right.</span></div>
+        <div class="step"><b>Begin</b><span>Payment, and the redesign starts.</span></div>
+      </div>
+    </div>
+    <div>
+      <h2>What I'll need from you</h2>
+      <ul class="tight">
+        <li>Two or three projects you're comfortable featuring, with any real results or numbers</li>
+        <li>OK to name the organisations you've worked with</li>
+        <li>Access to your current site and domain</li>
+        <li>Where the site should live: we'll go over the hosting options on our call</li>
+        <li>Your LinkedIn and any other profiles</li>
+        <li>Your call on voice: “I” throughout, or “I” on About and “we” on services</li>
+        <li>Whether Antiracism in Action stays its own service or becomes part of Belonging &amp; Culture</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band plane" id="cost">
+  <div class="wrap">
+    <h2>Cost</h2>
+    <div class="bill">
+      <div class="grp">
+        <h3>Now</h3>
+        <ul class="lines">
+          <li><b>Strategy and English copy</b><span>Site map, positioning and a page-by-page copy refresh</span></li>
+          <li><b>Spanish site</b><span>Every page adapted into Spanish, reviewed by you</span></li>
+          <li><b>Design and build</b><span>The design shown here, on the homepage and every inner page</span></li>
+          <li><b>Your own editor</b><span>Change text, photos, services, testimonials and FAQs in both languages yourself</span></li>
+          <li><b>Search and AI setup</b><span>Titles, descriptions, alt text, headings, language tags, structured data, redirects and AI access</span></li>
+          <li><b>Tracking</b><span>Google Business Profile, Search Console, Bing, analytics and booking tracking</span></li>
+          <li><b>Launch</b><span>On the hosting we choose together, plus 30 days of fixes</span></li>
+          <li><b>First year of care</b><span>Hosting, updates and the monthly report for the first 12 months</span></li>
+        </ul>
+        <div class="total"><span>=</span><b>$1,000</b><small>one time</small></div>
+      </div>
+      <div class="grp">
+        <h3>From year two</h3>
+        <ul class="lines">
+          <li><b>Hosting and upkeep</b><span>Platform, domain, security and backups</span></li>
+          <li><b>Updates</b><span>Small text and photo changes whenever you need them</span></li>
+          <li><b>Monthly report</b><span>The report described above, with my notes and recommendations</span></li>
+        </ul>
+        <div class="total"><span>=</span><b>$1,000</b><small>per year</small></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:20px">You own everything: the domain, the hosting account, the code, and every word and photo, all in your name. Nothing is locked to me. Not included: a professional photo shoot or ongoing articles; we can add either later.</p>
+    <p style="margin-top:28px">When you're ready, reply and we'll set up the call.</p>
+    <a class="btn" href="/proposals/leon-consulting/homepage">See the homepage design</a>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap"><small>Based on a review of all 23 pages of leonconsulting.org on 18 December 2026. The quotes, photos and organisations come from your current site.</small></div></footer>
+
+<script>
+{
+  const phases=[["Strategy & copy",0,35,"Structure, positioning, English copy"],["Spanish",25,65,"Adaptation and your review"],["Design & build",15,85,"All pages, both languages"],["Search & AI setup",70,92,"Titles, alt text, structured data, AI access"],["Launch",85,100,"Checks, redirects, go live","g"]];
+  document.getElementById('road').innerHTML=phases.map(([n,a,b,d,c])=>`<div class="row"><div class="lbl"><strong>${n}</strong><span>${d}</span></div><div class="track"><div class="seg ${c||''}" style="left:${a}%;width:${b-a}%"></div></div></div>`).join('');
+}
+</script>
+</body>
+</html>
